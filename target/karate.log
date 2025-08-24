@@ -1,0 +1,2919 @@
+22:19:37.384 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+22:19:37.387 [main] DEBUG com.intuit.karate.Suite - waiting for 2 features to complete
+22:19:37.853 [pool-2-thread-1] INFO  com.intuit.karate - karate.env system property was: null 
+22:19:37.853 [pool-2-thread-2] INFO  com.intuit.karate - karate.env system property was: null 
+22:19:37.853 [pool-2-thread-3] INFO  com.intuit.karate - karate.env system property was: null 
+22:19:37.866 [pool-2-thread-3] ERROR com.intuit.karate - classpath:examples/users/users.feature:5
+* env = "dev"
+no step-definition method match found for: env = "dev"
+classpath:examples/users/users.feature:5
+22:19:37.866 [pool-2-thread-2] ERROR com.intuit.karate - classpath:examples/users/users.feature:5
+* env = "dev"
+no step-definition method match found for: env = "dev"
+classpath:examples/users/users.feature:5
+22:19:38.008 [pool-2-thread-1] DEBUG com.intuit.karate - request:
+1 > POST https://petstore.swagger.io/v2/pet
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 164
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"id":0,"category":{"id":0,"name":"DogBery"},"name":"doggie cool","photoUrls":["https:\/\/prnt.sc\/02W52K6hu5eR"],"tags":[{"id":0,"name":"string"}],"status":"sold"}
+
+22:19:39.432 [pool-2-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 1422
+1 < 200
+1 < Date: Fri, 27 Jun 2025 02:19:39 GMT
+1 < Content-Type: application/json
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+{"id":9223372016900011694,"category":{"id":0,"name":"DogBery"},"name":"doggie cool","photoUrls":["https://prnt.sc/02W52K6hu5eR"],"tags":[{"id":0,"name":"string"}],"status":"sold"}
+
+22:19:39.436 [pool-2-thread-1] INFO  com.intuit.karate - [print] My new pet is:  9223372016900011694 
+22:19:39.441 [pool-2-thread-1] DEBUG com.intuit.karate - request:
+2 > GET https://petstore.swagger.io/v2/pet/9223372016900011694
+2 > Host: petstore.swagger.io
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+2 > Accept-Encoding: gzip,deflate
+
+
+22:19:39.607 [pool-2-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 166
+2 < 404
+2 < Date: Fri, 27 Jun 2025 02:19:39 GMT
+2 < Content-Type: application/json
+2 < Transfer-Encoding: chunked
+2 < Connection: keep-alive
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+2 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+2 < Server: Jetty(9.2.9.v20150224)
+{"code":1,"type":"error","message":"Pet not found"}
+
+22:19:39.611 [pool-2-thread-1] ERROR com.intuit.karate - classpath:examples/pets/pets.feature:39
+Then status 200
+status code was: 404, expected: 200, response time in milliseconds: 166, url: https://petstore.swagger.io/v2/pet/9223372016900011694, response: 
+{"code":1,"type":"error","message":"Pet not found"}
+classpath:examples/pets/pets.feature:39
+22:19:39.854 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<fail>> feature 1 of 2 (1 remaining) classpath:examples/pets/pets.feature
+22:19:39.888 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<fail>> feature 2 of 2 (0 remaining) classpath:examples/users/users.feature
+22:22:52.445 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+22:22:52.448 [main] INFO  com.intuit.karate.Suite - backed up existing 'target/karate-reports' dir to: target/karate-reports_1750990972447
+22:22:52.449 [main] DEBUG com.intuit.karate.Suite - waiting for 2 features to complete
+22:22:52.946 [pool-2-thread-3] INFO  com.intuit.karate - karate.env system property was: null 
+22:22:52.946 [pool-2-thread-1] INFO  com.intuit.karate - karate.env system property was: null 
+22:22:52.946 [pool-2-thread-2] INFO  com.intuit.karate - karate.env system property was: null 
+22:22:53.092 [pool-2-thread-2] DEBUG com.intuit.karate - request:
+1 > GET https://petstore.swagger.io/v2/api/users%3Fpage=2
+1 > x-api-key: reqres-free-v1
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+1 > Accept-Encoding: gzip,deflate
+
+
+22:22:53.092 [pool-2-thread-1] DEBUG com.intuit.karate - request:
+1 > POST https://petstore.swagger.io/v2/pet
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 164
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"id":0,"category":{"id":0,"name":"DogBery"},"name":"doggie cool","photoUrls":["https:\/\/prnt.sc\/02W52K6hu5eR"],"tags":[{"id":0,"name":"string"}],"status":"sold"}
+
+22:22:53.092 [pool-2-thread-3] DEBUG com.intuit.karate - request:
+1 > POST https://petstore.swagger.io/v2/api/users/2
+1 > x-api-key: reqres-free-v1
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 29
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"name":"Testson","job":"QA"}
+
+22:22:54.468 [pool-2-thread-2] DEBUG com.intuit.karate - response time in milliseconds: 1374
+1 < 404
+1 < Date: Fri, 27 Jun 2025 02:22:54 GMT
+1 < Content-Type: application/xml
+1 < Content-Length: 183
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><apiResponse><message>null for uri: http://petstore.swagger.io/v2/api/users%3Fpage=2</message><type>unknown</type></apiResponse>
+
+22:22:54.468 [pool-2-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 1376
+1 < 200
+1 < Date: Fri, 27 Jun 2025 02:22:54 GMT
+1 < Content-Type: application/json
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+{"id":9222968140497181609,"category":{"id":0,"name":"DogBery"},"name":"doggie cool","photoUrls":["https://prnt.sc/02W52K6hu5eR"],"tags":[{"id":0,"name":"string"}],"status":"sold"}
+
+22:22:54.468 [pool-2-thread-3] DEBUG com.intuit.karate - response time in milliseconds: 1374
+1 < 404
+1 < Date: Fri, 27 Jun 2025 02:22:54 GMT
+1 < Content-Type: application/xml
+1 < Content-Length: 176
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><apiResponse><message>null for uri: http://petstore.swagger.io/v2/api/users/2</message><type>unknown</type></apiResponse>
+
+22:22:54.476 [pool-2-thread-1] INFO  com.intuit.karate - [print] My new pet is:  9222968140497181609 
+22:22:54.481 [pool-2-thread-1] DEBUG com.intuit.karate - request:
+2 > GET https://petstore.swagger.io/v2/pet/9222968140497181609
+2 > Host: petstore.swagger.io
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+2 > Accept-Encoding: gzip,deflate
+
+
+22:22:54.482 [pool-2-thread-2] ERROR com.intuit.karate - classpath:examples/users/users.feature:11
+Then status 200
+status code was: 404, expected: 200, response time in milliseconds: 1374, url: https://petstore.swagger.io/v2/api/users%3Fpage=2, response: 
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><apiResponse><message>null for uri: http://petstore.swagger.io/v2/api/users%3Fpage=2</message><type>unknown</type></apiResponse>
+classpath:examples/users/users.feature:11
+22:22:54.482 [pool-2-thread-3] ERROR com.intuit.karate - classpath:examples/users/users.feature:25
+Then status 201
+status code was: 404, expected: 201, response time in milliseconds: 1374, url: https://petstore.swagger.io/v2/api/users/2, response: 
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><apiResponse><message>null for uri: http://petstore.swagger.io/v2/api/users/2</message><type>unknown</type></apiResponse>
+classpath:examples/users/users.feature:25
+22:22:54.649 [pool-2-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 167
+2 < 404
+2 < Date: Fri, 27 Jun 2025 02:22:54 GMT
+2 < Content-Type: application/json
+2 < Transfer-Encoding: chunked
+2 < Connection: keep-alive
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+2 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+2 < Server: Jetty(9.2.9.v20150224)
+{"code":1,"type":"error","message":"Pet not found"}
+
+22:22:54.650 [pool-2-thread-1] ERROR com.intuit.karate - classpath:examples/pets/pets.feature:39
+Then status 200
+status code was: 404, expected: 200, response time in milliseconds: 167, url: https://petstore.swagger.io/v2/pet/9222968140497181609, response: 
+{"code":1,"type":"error","message":"Pet not found"}
+classpath:examples/pets/pets.feature:39
+22:22:54.896 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<fail>> feature 1 of 2 (1 remaining) classpath:examples/pets/pets.feature
+22:22:54.931 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<fail>> feature 2 of 2 (0 remaining) classpath:examples/users/users.feature
+22:24:07.130 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+22:24:07.133 [main] INFO  com.intuit.karate.Suite - backed up existing 'target/karate-reports' dir to: target/karate-reports_1750991047132
+22:24:07.135 [main] DEBUG com.intuit.karate.Suite - waiting for 2 features to complete
+22:24:07.628 [pool-2-thread-3] INFO  com.intuit.karate - karate.env system property was: null 
+22:24:07.628 [pool-2-thread-2] INFO  com.intuit.karate - karate.env system property was: null 
+22:24:07.628 [pool-2-thread-1] INFO  com.intuit.karate - karate.env system property was: null 
+22:24:07.758 [pool-2-thread-2] DEBUG com.intuit.karate - request:
+1 > GET https://petstore.swagger.io/v2/api/users%3Fpage=2
+1 > x-api-key: reqres-free-v1
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+1 > Accept-Encoding: gzip,deflate
+
+
+22:24:07.758 [pool-2-thread-3] DEBUG com.intuit.karate - request:
+1 > POST https://petstore.swagger.io/v2/api/users/2
+1 > x-api-key: reqres-free-v1
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 29
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"name":"Testson","job":"QA"}
+
+22:24:07.758 [pool-2-thread-1] DEBUG com.intuit.karate - request:
+1 > POST https://petstore.swagger.io/v2/pet
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 164
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"id":0,"category":{"id":0,"name":"DogBery"},"name":"doggie cool","photoUrls":["https:\/\/prnt.sc\/02W52K6hu5eR"],"tags":[{"id":0,"name":"string"}],"status":"sold"}
+
+22:24:08.094 [pool-2-thread-3] DEBUG com.intuit.karate - response time in milliseconds: 333
+1 < 404
+1 < Date: Fri, 27 Jun 2025 02:24:08 GMT
+1 < Content-Type: application/xml
+1 < Content-Length: 176
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><apiResponse><message>null for uri: http://petstore.swagger.io/v2/api/users/2</message><type>unknown</type></apiResponse>
+
+22:24:08.094 [pool-2-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 333
+1 < 200
+1 < Date: Fri, 27 Jun 2025 02:24:08 GMT
+1 < Content-Type: application/json
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+{"id":9223372016900011721,"category":{"id":0,"name":"DogBery"},"name":"doggie cool","photoUrls":["https://prnt.sc/02W52K6hu5eR"],"tags":[{"id":0,"name":"string"}],"status":"sold"}
+
+22:24:08.097 [pool-2-thread-2] DEBUG com.intuit.karate - response time in milliseconds: 339
+1 < 404
+1 < Date: Fri, 27 Jun 2025 02:24:08 GMT
+1 < Content-Type: application/xml
+1 < Content-Length: 183
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><apiResponse><message>null for uri: http://petstore.swagger.io/v2/api/users%3Fpage=2</message><type>unknown</type></apiResponse>
+
+22:24:08.104 [pool-2-thread-1] INFO  com.intuit.karate - [print] My new pet is:  9223372016900011721 
+22:24:08.110 [pool-2-thread-1] DEBUG com.intuit.karate - request:
+2 > GET https://petstore.swagger.io/v2/pet/9223372016900011721
+2 > Host: petstore.swagger.io
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+2 > Accept-Encoding: gzip,deflate
+
+
+22:24:08.110 [pool-2-thread-3] ERROR com.intuit.karate - classpath:examples/users/users.feature:25
+Then status 201
+status code was: 404, expected: 201, response time in milliseconds: 333, url: https://petstore.swagger.io/v2/api/users/2, response: 
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><apiResponse><message>null for uri: http://petstore.swagger.io/v2/api/users/2</message><type>unknown</type></apiResponse>
+classpath:examples/users/users.feature:25
+22:24:08.110 [pool-2-thread-2] ERROR com.intuit.karate - classpath:examples/users/users.feature:11
+Then status 200
+status code was: 404, expected: 200, response time in milliseconds: 339, url: https://petstore.swagger.io/v2/api/users%3Fpage=2, response: 
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><apiResponse><message>null for uri: http://petstore.swagger.io/v2/api/users%3Fpage=2</message><type>unknown</type></apiResponse>
+classpath:examples/users/users.feature:11
+22:24:08.291 [pool-2-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 180
+2 < 200
+2 < Date: Fri, 27 Jun 2025 02:24:08 GMT
+2 < Content-Type: application/json
+2 < Transfer-Encoding: chunked
+2 < Connection: keep-alive
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+2 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+2 < Server: Jetty(9.2.9.v20150224)
+{"id":9223372016900011721,"category":{"id":0,"name":"DogBery"},"name":"doggie cool","photoUrls":["https://prnt.sc/02W52K6hu5eR"],"tags":[{"id":0,"name":"string"}],"status":"sold"}
+
+22:24:08.301 [pool-2-thread-1] DEBUG com.intuit.karate - request:
+3 > PUT https://petstore.swagger.io/v2/pet
+3 > Content-Type: application/json; charset=UTF-8
+3 > Content-Length: 185
+3 > Host: petstore.swagger.io
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+3 > Accept-Encoding: gzip,deflate
+{"id":9223372016900011721,"category":{"id":0,"name":"DogBery"},"name":"doggie cool","photoUrls":["https:\/\/prnt.sc\/02W52K6hu5eR"],"tags":[{"id":0,"name":"string"}],"status":"pending"}
+
+22:24:08.486 [pool-2-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 184
+3 < 200
+3 < Date: Fri, 27 Jun 2025 02:24:08 GMT
+3 < Content-Type: application/json
+3 < Transfer-Encoding: chunked
+3 < Connection: keep-alive
+3 < Access-Control-Allow-Origin: *
+3 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+3 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+3 < Server: Jetty(9.2.9.v20150224)
+{"id":9223372016900011721,"category":{"id":0,"name":"DogBery"},"name":"doggie cool","photoUrls":["https://prnt.sc/02W52K6hu5eR"],"tags":[{"id":0,"name":"string"}],"status":"pending"}
+
+22:24:08.490 [pool-2-thread-1] INFO  com.intuit.karate - [print] {
+  "id": 9223372016900011721,
+  "category": {
+    "id": 0,
+    "name": "DogBery"
+  },
+  "name": "doggie cool",
+  "photoUrls": [
+    "https://prnt.sc/02W52K6hu5eR"
+  ],
+  "tags": [
+    {
+      "id": 0,
+      "name": "string"
+    }
+  ],
+  "status": "pending"
+}
+ 
+22:24:08.749 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<pass>> feature 1 of 2 (1 remaining) classpath:examples/pets/pets.feature
+22:24:08.782 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<fail>> feature 2 of 2 (0 remaining) classpath:examples/users/users.feature
+09:56:27.794 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+09:56:27.797 [main] INFO  com.intuit.karate.Suite - backed up existing 'target/karate-reports' dir to: target/karate-reports_1751032587796
+09:56:27.799 [main] DEBUG com.intuit.karate.Suite - waiting for 2 features to complete
+09:56:28.280 [pool-2-thread-1] INFO  com.intuit.karate - karate.env system property was: null 
+09:56:28.280 [pool-2-thread-2] INFO  com.intuit.karate - karate.env system property was: null 
+09:56:28.280 [pool-2-thread-3] INFO  com.intuit.karate - karate.env system property was: null 
+09:56:28.415 [pool-2-thread-2] DEBUG com.intuit.karate - request:
+1 > GET https://petstore.swagger.io/v2/api/users%3Fpage=2
+1 > x-api-key: reqres-free-v1
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+1 > Accept-Encoding: gzip,deflate
+
+
+09:56:28.415 [pool-2-thread-3] DEBUG com.intuit.karate - request:
+1 > POST https://petstore.swagger.io/v2/api/users/2
+1 > x-api-key: reqres-free-v1
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 29
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"name":"Testson","job":"QA"}
+
+09:56:28.415 [pool-2-thread-1] DEBUG com.intuit.karate - request:
+1 > POST https://petstore.swagger.io/v2/pet
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 164
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"id":0,"category":{"id":0,"name":"DogBery"},"name":"doggie cool","photoUrls":["https:\/\/prnt.sc\/02W52K6hu5eR"],"tags":[{"id":0,"name":"string"}],"status":"sold"}
+
+09:56:34.276 [pool-2-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 5858
+1 < 200
+1 < Date: Fri, 27 Jun 2025 13:56:34 GMT
+1 < Content-Type: application/json
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+{"id":9223372036854775807,"category":{"id":0,"name":"DogBery"},"name":"doggie cool","photoUrls":["https://prnt.sc/02W52K6hu5eR"],"tags":[{"id":0,"name":"string"}],"status":"sold"}
+
+09:56:34.276 [pool-2-thread-3] DEBUG com.intuit.karate - response time in milliseconds: 5858
+1 < 404
+1 < Date: Fri, 27 Jun 2025 13:56:34 GMT
+1 < Content-Type: application/xml
+1 < Content-Length: 176
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><apiResponse><message>null for uri: http://petstore.swagger.io/v2/api/users/2</message><type>unknown</type></apiResponse>
+
+09:56:34.279 [pool-2-thread-2] DEBUG com.intuit.karate - response time in milliseconds: 5864
+1 < 404
+1 < Date: Fri, 27 Jun 2025 13:56:34 GMT
+1 < Content-Type: application/xml
+1 < Content-Length: 183
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><apiResponse><message>null for uri: http://petstore.swagger.io/v2/api/users%3Fpage=2</message><type>unknown</type></apiResponse>
+
+09:56:34.283 [pool-2-thread-1] INFO  com.intuit.karate - [print] My new pet is:  9223372036854775807 
+09:56:34.289 [pool-2-thread-1] DEBUG com.intuit.karate - request:
+2 > GET https://petstore.swagger.io/v2/pet/9223372036854775807
+2 > Host: petstore.swagger.io
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+2 > Accept-Encoding: gzip,deflate
+
+
+09:56:34.290 [pool-2-thread-2] ERROR com.intuit.karate - classpath:examples/users/users.feature:11
+Then status 200
+status code was: 404, expected: 200, response time in milliseconds: 5864, url: https://petstore.swagger.io/v2/api/users%3Fpage=2, response: 
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><apiResponse><message>null for uri: http://petstore.swagger.io/v2/api/users%3Fpage=2</message><type>unknown</type></apiResponse>
+classpath:examples/users/users.feature:11
+09:56:34.290 [pool-2-thread-3] ERROR com.intuit.karate - classpath:examples/users/users.feature:25
+Then status 201
+status code was: 404, expected: 201, response time in milliseconds: 5858, url: https://petstore.swagger.io/v2/api/users/2, response: 
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><apiResponse><message>null for uri: http://petstore.swagger.io/v2/api/users/2</message><type>unknown</type></apiResponse>
+classpath:examples/users/users.feature:25
+09:56:34.736 [pool-2-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 446
+2 < 200
+2 < Date: Fri, 27 Jun 2025 13:56:34 GMT
+2 < Content-Type: application/json
+2 < Transfer-Encoding: chunked
+2 < Connection: keep-alive
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+2 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+2 < Server: Jetty(9.2.9.v20150224)
+{"id":9223372036854775807,"category":{"id":0,"name":""},"name":"","photoUrls":[""],"tags":[{"id":0,"name":""}],"status":""}
+
+09:56:34.760 [pool-2-thread-1] DEBUG com.intuit.karate - request:
+3 > PUT https://petstore.swagger.io/v2/pet
+3 > Content-Type: application/json; charset=UTF-8
+3 > Content-Length: 130
+3 > Host: petstore.swagger.io
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+3 > Accept-Encoding: gzip,deflate
+{"id":9223372036854775807,"category":{"id":0,"name":""},"name":"","photoUrls":[""],"tags":[{"id":0,"name":""}],"status":"pending"}
+
+09:56:35.614 [pool-2-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 853
+3 < 200
+3 < Date: Fri, 27 Jun 2025 13:56:35 GMT
+3 < Content-Type: application/json
+3 < Transfer-Encoding: chunked
+3 < Connection: keep-alive
+3 < Access-Control-Allow-Origin: *
+3 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+3 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+3 < Server: Jetty(9.2.9.v20150224)
+{"id":9223372036854775807,"category":{"id":0,"name":""},"name":"","photoUrls":[""],"tags":[{"id":0,"name":""}],"status":"pending"}
+
+09:56:35.619 [pool-2-thread-1] INFO  com.intuit.karate - [print] {
+  "id": 9223372036854775807,
+  "category": {
+    "id": 0,
+    "name": ""
+  },
+  "name": "",
+  "photoUrls": [
+    ""
+  ],
+  "tags": [
+    {
+      "id": 0,
+      "name": ""
+    }
+  ],
+  "status": "pending"
+}
+ 
+09:56:35.905 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<pass>> feature 1 of 2 (1 remaining) classpath:examples/pets/pets.feature
+09:56:35.942 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<fail>> feature 2 of 2 (0 remaining) classpath:examples/users/users.feature
+09:59:48.084 [main] INFO  com.intuit.karate.Runner - using system property 'karate.env': dev
+09:59:48.413 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+09:59:48.417 [main] INFO  com.intuit.karate.Suite - backed up existing 'target/karate-reports' dir to: target/karate-reports_1751032788416
+09:59:48.419 [main] DEBUG com.intuit.karate.Suite - waiting for 2 features to complete
+09:59:48.895 [pool-2-thread-2] INFO  com.intuit.karate - karate.env system property was: dev 
+09:59:48.895 [pool-2-thread-1] INFO  com.intuit.karate - karate.env system property was: dev 
+09:59:48.895 [pool-2-thread-3] INFO  com.intuit.karate - karate.env system property was: dev 
+09:59:49.021 [pool-2-thread-2] DEBUG com.intuit.karate - request:
+1 > GET https://reqres.in/api/users%3Fpage=2
+1 > x-api-key: reqres-free-v1
+1 > Host: reqres.in
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+1 > Accept-Encoding: gzip,deflate
+
+
+09:59:49.021 [pool-2-thread-1] DEBUG com.intuit.karate - request:
+1 > POST https://reqres.in/pet
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 164
+1 > Host: reqres.in
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"id":0,"category":{"id":0,"name":"DogBery"},"name":"doggie cool","photoUrls":["https:\/\/prnt.sc\/02W52K6hu5eR"],"tags":[{"id":0,"name":"string"}],"status":"sold"}
+
+09:59:49.021 [pool-2-thread-3] DEBUG com.intuit.karate - request:
+1 > POST https://reqres.in/api/users/2
+1 > x-api-key: reqres-free-v1
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 29
+1 > Host: reqres.in
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"name":"Testson","job":"QA"}
+
+09:59:50.553 [pool-2-thread-3] DEBUG com.intuit.karate - response time in milliseconds: 1527
+1 < 201
+1 < Date: Fri, 27 Jun 2025 13:59:50 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 79
+1 < Connection: keep-alive
+1 < CF-RAY: 9565779c1f228bb6-ATL
+1 < Report-To: {"group":"heroku-nel","max_age":3600,"endpoints":[{"url":"https://nel.heroku.com/reports?ts=1751032790&sid=c4c9725f-1ab0-44d8-820f-430df2718e11&s=VYqO%2BofhvAa4Q1zlev4JCkLhEFkaAXQLPzg7wXPGjUc%3D"}]}
+1 < Reporting-Endpoints: heroku-nel=https://nel.heroku.com/reports?ts=1751032790&sid=c4c9725f-1ab0-44d8-820f-430df2718e11&s=VYqO%2BofhvAa4Q1zlev4JCkLhEFkaAXQLPzg7wXPGjUc%3D
+1 < Nel: {"report_to":"heroku-nel","max_age":3600,"success_fraction":0.005,"failure_fraction":0.05,"response_headers":["Via"]}
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Ratelimit-Policy: 100;w=60
+1 < Ratelimit-Limit: 100
+1 < Ratelimit-Remaining: 98
+1 < Ratelimit-Reset: 60
+1 < Etag: W/"4f-1tv+9Vyn44Gqo/Hc58MyfhIJ0cI"
+1 < Via: 1.1 vegur
+1 < cf-cache-status: DYNAMIC
+1 < Server: cloudflare
+1 < server-timing: cfL4;desc="?proto=TCP&rtt=44279&min_rtt=43757&rtt_var=17454&sent=6&recv=7&lost=0&retrans=0&sent_bytes=3108&recv_bytes=869&delivery_rate=86862&cwnd=250&unsent_bytes=0&cid=65d443ab8e7ca059&ts=278&x=0"
+{"name":"Testson","job":"QA","id":"211","createdAt":"2025-06-27T13:59:50.554Z"}
+
+09:59:50.553 [pool-2-thread-2] DEBUG com.intuit.karate - response time in milliseconds: 1531
+1 < 200
+1 < Date: Fri, 27 Jun 2025 13:59:50 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < Report-To: {"group":"heroku-nel","max_age":3600,"endpoints":[{"url":"https://nel.heroku.com/reports?ts=1750986160&sid=c4c9725f-1ab0-44d8-820f-430df2718e11&s=nxDsOY07c67YOMpTVjeaO9IFgtkz3bInSyjOZXxfztQ%3D"}]}
+1 < Reporting-Endpoints: heroku-nel=https://nel.heroku.com/reports?ts=1750986160&sid=c4c9725f-1ab0-44d8-820f-430df2718e11&s=nxDsOY07c67YOMpTVjeaO9IFgtkz3bInSyjOZXxfztQ%3D
+1 < Nel: {"report_to":"heroku-nel","max_age":3600,"success_fraction":0.005,"failure_fraction":0.05,"response_headers":["Via"]}
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Ratelimit-Policy: 100;w=60
+1 < Ratelimit-Limit: 100
+1 < Ratelimit-Remaining: 98
+1 < Ratelimit-Reset: 60
+1 < Etag: W/"2fb-zJ/iiAzm4zf7SruyfEtNo0xEDoY"
+1 < Via: 1.1 vegur
+1 < Cache-Control: max-age=14400
+1 < CF-Cache-Status: REVALIDATED
+1 < Vary: Accept-Encoding
+1 < Server: cloudflare
+1 < CF-RAY: 9565779c0ebebf73-ATL
+1 < server-timing: cfL4;desc="?proto=TCP&rtt=43320&min_rtt=42833&rtt_var=17038&sent=6&recv=7&lost=0&retrans=0&sent_bytes=3106&recv_bytes=779&delivery_rate=89098&cwnd=252&unsent_bytes=0&cid=05eecffb0870472c&ts=287&x=0"
+{"page":1,"per_page":6,"total":12,"total_pages":2,"data":[{"id":1,"name":"cerulean","year":2000,"color":"#98B2D1","pantone_value":"15-4020"},{"id":2,"name":"fuchsia rose","year":2001,"color":"#C74375","pantone_value":"17-2031"},{"id":3,"name":"true red","year":2002,"color":"#BF1932","pantone_value":"19-1664"},{"id":4,"name":"aqua sky","year":2003,"color":"#7BC4C4","pantone_value":"14-4811"},{"id":5,"name":"tigerlily","year":2004,"color":"#E2583E","pantone_value":"17-1456"},{"id":6,"name":"blue turquoise","year":2005,"color":"#53B0AE","pantone_value":"15-5217"}],"support":{"url":"https://contentcaddy.io?utm_source=reqres&utm_medium=json&utm_campaign=referral","text":"Tired of writing endless social media content? Let Content Caddy generate it for you."}}
+
+09:59:50.553 [pool-2-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 1528
+1 < 404
+1 < Date: Fri, 27 Jun 2025 13:59:50 GMT
+1 < Content-Type: text/html; charset=utf-8
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < Server: cloudflare
+1 < Report-To: {"group":"heroku-nel","max_age":3600,"endpoints":[{"url":"https://nel.heroku.com/reports?ts=1751032790&sid=c4c9725f-1ab0-44d8-820f-430df2718e11&s=VYqO%2BofhvAa4Q1zlev4JCkLhEFkaAXQLPzg7wXPGjUc%3D"}]}
+1 < Reporting-Endpoints: heroku-nel=https://nel.heroku.com/reports?ts=1751032790&sid=c4c9725f-1ab0-44d8-820f-430df2718e11&s=VYqO%2BofhvAa4Q1zlev4JCkLhEFkaAXQLPzg7wXPGjUc%3D
+1 < Nel: {"report_to":"heroku-nel","max_age":3600,"success_fraction":0.005,"failure_fraction":0.05,"response_headers":["Via"]}
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Via: 1.1 vegur
+1 < Cf-Cache-Status: DYNAMIC
+1 < CF-RAY: 9565779c1e9b20b3-ATL
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <!-- Google Tag Manager -->
+        <script>
+            ;(function (w, d, s, l, i) {
+                w[l] = w[l] || []
+                w[l].push({
+                    'gtm.start': new Date().getTime(),
+                    event: 'gtm.js',
+                })
+                var f = d.getElementsByTagName(s)[0],
+                    j = d.createElement(s),
+                    dl = l != 'dataLayer' ? '&l=' + l : ''
+                j.async = true
+                j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl
+                f.parentNode.insertBefore(j, f)
+            })(window, document, 'script', 'dataLayer', 'GTM-KB622KF')
+        </script>
+        <!-- End Google Tag Manager -->
+        <script src="https://js.stripe.com/v3/"></script>
+        <meta charset="utf-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1.0, maximum-scale=1.0"
+        />
+        <meta
+            name="description"
+            content="A hosted REST-API ready to respond to your AJAX requests"
+        />
+        <title>
+            Reqres - A hosted REST-API ready to respond to your AJAX requests
+        </title>
+        <link
+            href="//maxcdn.bootstrapcdn.com/font-awesome/4.2.0/css/font-awesome.min.css"
+            rel="stylesheet"
+        />
+
+        <link rel="stylesheet" href="/css/app.css" />
+        <script
+            type="text/javascript"
+            src="//m.servedby-buysellads.com/monetization.custom.js"
+        ></script>
+    </head>
+    <body>
+        <div class="header-content">
+            <header class="main-header">
+                <section class="wrap t-center">
+                    <h1 class="logo">
+                        <a href="/"><img src="/img/logo.png" alt="" /></a>
+                    </h1>
+                    <a class="btn-primary" href="/signup">Get FREE API Key</a>
+                </section>
+            </header>
+        </div>
+        <div>404</div>
+        <footer>
+            <div class="wrap">
+                <hr class="dark" />
+                <p class="t-center">
+                    Made for developers and designers by
+                    <a href="https://benhowdle.im">Ben Howdle</a>
+                </p>
+            </div>
+        </footer>
+        <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/fastclick/1.0.3/fastclick.min.js"></script>
+        <script src="/js/app.js"></script>
+        <!-- Global site tag (gtag.js) - Google Analytics -->
+        <script
+            async
+            src="https://www.googletagmanager.com/gtag/js?id=UA-174008107-1"
+        ></script>
+        <script>
+            window.dataLayer = window.dataLayer || []
+            function gtag() {
+                dataLayer.push(arguments)
+            }
+            gtag('js', new Date())
+
+            gtag('config', 'UA-174008107-1')
+        </script>
+        <script>
+            ;(function (i, s, o, g, r, a, m) {
+                i['GoogleAnalyticsObject'] = r
+                ;(i[r] =
+                    i[r] ||
+                    function () {
+                        ;(i[r].q = i[r].q || []).push(arguments)
+                    }),
+                    (i[r].l = 1 * new Date())
+                ;(a = s.createElement(o)), (m = s.getElementsByTagName(o)[0])
+                a.async = 1
+                a.src = g
+                m.parentNode.insertBefore(a, m)
+            })(
+                window,
+                document,
+                'script',
+                '//www.google-analytics.com/analytics.js',
+                'ga'
+            )
+
+            ga('create', 'UA-55888877-1', 'auto')
+            ga('send', 'pageview')
+        </script>
+        <script>
+            ;(function () {
+                if (typeof _bsa !== 'undefined' && _bsa) {
+                    _bsa.init(
+                        'custom',
+                        'CEBIP53J',
+                        'placement:reqresin-sponsor',
+                        {
+                            target: '#impeccable-js',
+                            template: `
+        <a href="##link##" rel="sponsored noopener" target="_blank" title="##company## — ##tagline##">
+        <img src="##logo##" style="background-color: ##backgroundColor##">
+        <div class="sponsor-description">##description##</div>
+        <div class="sponsor-cta" style="background-color: ##backgroundColor##; color: ##textColor##">##callToAction##</div>
+        </a>
+        `,
+                        }
+                    )
+                }
+            })()
+        </script>
+    </body>
+</html>
+
+
+09:59:50.570 [pool-2-thread-1] ERROR com.intuit.karate - classpath:examples/pets/pets.feature:32
+Then status 200
+status code was: 404, expected: 200, response time in milliseconds: 1528, url: https://reqres.in/pet, response: 
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <!-- Google Tag Manager -->
+        <script>
+            ;(function (w, d, s, l, i) {
+                w[l] = w[l] || []
+                w[l].push({
+                    'gtm.start': new Date().getTime(),
+                    event: 'gtm.js',
+                })
+                var f = d.getElementsByTagName(s)[0],
+                    j = d.createElement(s),
+                    dl = l != 'dataLayer' ? '&l=' + l : ''
+                j.async = true
+                j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl
+                f.parentNode.insertBefore(j, f)
+            })(window, document, 'script', 'dataLayer', 'GTM-KB622KF')
+        </script>
+        <!-- End Google Tag Manager -->
+        <script src="https://js.stripe.com/v3/"></script>
+        <meta charset="utf-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1.0, maximum-scale=1.0"
+        />
+        <meta
+            name="description"
+            content="A hosted REST-API ready to respond to your AJAX requests"
+        />
+        <title>
+            Reqres - A hosted REST-API ready to respond to your AJAX requests
+        </title>
+        <link
+            href="//maxcdn.bootstrapcdn.com/font-awesome/4.2.0/css/font-awesome.min.css"
+            rel="stylesheet"
+        />
+
+        <link rel="stylesheet" href="/css/app.css" />
+        <script
+            type="text/javascript"
+            src="//m.servedby-buysellads.com/monetization.custom.js"
+        ></script>
+    </head>
+    <body>
+        <div class="header-content">
+            <header class="main-header">
+                <section class="wrap t-center">
+                    <h1 class="logo">
+                        <a href="/"><img src="/img/logo.png" alt="" /></a>
+                    </h1>
+                    <a class="btn-primary" href="/signup">Get FREE API Key</a>
+                </section>
+            </header>
+        </div>
+        <div>404</div>
+        <footer>
+            <div class="wrap">
+                <hr class="dark" />
+                <p class="t-center">
+                    Made for developers and designers by
+                    <a href="https://benhowdle.im">Ben Howdle</a>
+                </p>
+            </div>
+        </footer>
+        <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/fastclick/1.0.3/fastclick.min.js"></script>
+        <script src="/js/app.js"></script>
+        <!-- Global site tag (gtag.js) - Google Analytics -->
+        <script
+            async
+            src="https://www.googletagmanager.com/gtag/js?id=UA-174008107-1"
+        ></script>
+        <script>
+            window.dataLayer = window.dataLayer || []
+            function gtag() {
+                dataLayer.push(arguments)
+            }
+            gtag('js', new Date())
+
+            gtag('config', 'UA-174008107-1')
+        </script>
+        <script>
+            ;(function (i, s, o, g, r, a, m) {
+                i['GoogleAnalyticsObject'] = r
+                ;(i[r] =
+                    i[r] ||
+                    function () {
+                        ;(i[r].q = i[r].q || []).push(arguments)
+                    }),
+                    (i[r].l = 1 * new Date())
+                ;(a = s.createElement(o)), (m = s.getElementsByTagName(o)[0])
+                a.async = 1
+                a.src = g
+                m.parentNode.insertBefore(a, m)
+            })(
+                window,
+                document,
+                'script',
+                '//www.google-analytics.com/analytics.js',
+                'ga'
+            )
+
+            ga('create', 'UA-55888877-1', 'auto')
+            ga('send', 'pageview')
+        </script>
+        <script>
+            ;(function () {
+                if (typeof _bsa !== 'undefined' && _bsa) {
+                    _bsa.init(
+                        'custom',
+                        'CEBIP53J',
+                        'placement:reqresin-sponsor',
+                        {
+                            target: '#impeccable-js',
+                            template: `
+        <a href="##link##" rel="sponsored noopener" target="_blank" title="##company## — ##tagline##">
+        <img src="##logo##" style="background-color: ##backgroundColor##">
+        <div class="sponsor-description">##description##</div>
+        <div class="sponsor-cta" style="background-color: ##backgroundColor##; color: ##textColor##">##callToAction##</div>
+        </a>
+        `,
+                        }
+                    )
+                }
+            })()
+        </script>
+    </body>
+</html>
+
+classpath:examples/pets/pets.feature:32
+09:59:50.820 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<fail>> feature 1 of 2 (1 remaining) classpath:examples/pets/pets.feature
+09:59:50.853 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<pass>> feature 2 of 2 (0 remaining) classpath:examples/users/users.feature
+10:00:31.300 [main] INFO  com.intuit.karate.Runner - using system property 'karate.env': qa
+10:00:31.640 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+10:00:31.643 [main] INFO  com.intuit.karate.Suite - backed up existing 'target/karate-reports' dir to: target/karate-reports_1751032831642
+10:00:31.645 [main] DEBUG com.intuit.karate.Suite - waiting for 2 features to complete
+10:00:32.113 [pool-2-thread-2] INFO  com.intuit.karate - karate.env system property was: qa 
+10:00:32.113 [pool-2-thread-1] INFO  com.intuit.karate - karate.env system property was: qa 
+10:00:32.113 [pool-2-thread-3] INFO  com.intuit.karate - karate.env system property was: qa 
+10:00:32.246 [pool-2-thread-2] DEBUG com.intuit.karate - request:
+1 > GET https://petstore.swagger.io/v2/api/users%3Fpage=2
+1 > x-api-key: reqres-free-v1
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+1 > Accept-Encoding: gzip,deflate
+
+
+10:00:32.246 [pool-2-thread-3] DEBUG com.intuit.karate - request:
+1 > POST https://petstore.swagger.io/v2/api/users/2
+1 > x-api-key: reqres-free-v1
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 29
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"name":"Testson","job":"QA"}
+
+10:00:32.246 [pool-2-thread-1] DEBUG com.intuit.karate - request:
+1 > POST https://petstore.swagger.io/v2/pet
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 164
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"id":0,"category":{"id":0,"name":"DogBery"},"name":"doggie cool","photoUrls":["https:\/\/prnt.sc\/02W52K6hu5eR"],"tags":[{"id":0,"name":"string"}],"status":"sold"}
+
+10:00:33.629 [pool-2-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 1381
+1 < 200
+1 < Date: Fri, 27 Jun 2025 14:00:33 GMT
+1 < Content-Type: application/json
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+{"id":9223372036854775807,"category":{"id":0,"name":"DogBery"},"name":"doggie cool","photoUrls":["https://prnt.sc/02W52K6hu5eR"],"tags":[{"id":0,"name":"string"}],"status":"sold"}
+
+10:00:33.636 [pool-2-thread-1] INFO  com.intuit.karate - [print] My new pet is:  9223372036854775807 
+10:00:33.640 [pool-2-thread-3] DEBUG com.intuit.karate - response time in milliseconds: 1394
+1 < 404
+1 < Date: Fri, 27 Jun 2025 14:00:33 GMT
+1 < Content-Type: application/xml
+1 < Content-Length: 176
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><apiResponse><message>null for uri: http://petstore.swagger.io/v2/api/users/2</message><type>unknown</type></apiResponse>
+
+10:00:33.642 [pool-2-thread-2] DEBUG com.intuit.karate - response time in milliseconds: 1396
+1 < 404
+1 < Date: Fri, 27 Jun 2025 14:00:33 GMT
+1 < Content-Type: application/xml
+1 < Content-Length: 183
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><apiResponse><message>null for uri: http://petstore.swagger.io/v2/api/users%3Fpage=2</message><type>unknown</type></apiResponse>
+
+10:00:33.642 [pool-2-thread-1] DEBUG com.intuit.karate - request:
+2 > GET https://petstore.swagger.io/v2/pet/9223372036854775807
+2 > Host: petstore.swagger.io
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+2 > Accept-Encoding: gzip,deflate
+
+
+10:00:33.650 [pool-2-thread-3] ERROR com.intuit.karate - classpath:examples/users/users.feature:25
+Then status 201
+status code was: 404, expected: 201, response time in milliseconds: 1394, url: https://petstore.swagger.io/v2/api/users/2, response: 
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><apiResponse><message>null for uri: http://petstore.swagger.io/v2/api/users/2</message><type>unknown</type></apiResponse>
+classpath:examples/users/users.feature:25
+10:00:33.650 [pool-2-thread-2] ERROR com.intuit.karate - classpath:examples/users/users.feature:11
+Then status 200
+status code was: 404, expected: 200, response time in milliseconds: 1396, url: https://petstore.swagger.io/v2/api/users%3Fpage=2, response: 
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><apiResponse><message>null for uri: http://petstore.swagger.io/v2/api/users%3Fpage=2</message><type>unknown</type></apiResponse>
+classpath:examples/users/users.feature:11
+10:00:33.806 [pool-2-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 163
+2 < 200
+2 < Date: Fri, 27 Jun 2025 14:00:33 GMT
+2 < Content-Type: application/json
+2 < Transfer-Encoding: chunked
+2 < Connection: keep-alive
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+2 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+2 < Server: Jetty(9.2.9.v20150224)
+{"id":9223372036854775807,"category":{"id":0,"name":"DogBery"},"name":"doggie cool","photoUrls":["https://prnt.sc/02W52K6hu5eR"],"tags":[{"id":0,"name":"string"}],"status":"sold"}
+
+10:00:33.815 [pool-2-thread-1] DEBUG com.intuit.karate - request:
+3 > PUT https://petstore.swagger.io/v2/pet
+3 > Content-Type: application/json; charset=UTF-8
+3 > Content-Length: 185
+3 > Host: petstore.swagger.io
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+3 > Accept-Encoding: gzip,deflate
+{"id":9223372036854775807,"category":{"id":0,"name":"DogBery"},"name":"doggie cool","photoUrls":["https:\/\/prnt.sc\/02W52K6hu5eR"],"tags":[{"id":0,"name":"string"}],"status":"pending"}
+
+10:00:33.985 [pool-2-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 170
+3 < 200
+3 < Date: Fri, 27 Jun 2025 14:00:34 GMT
+3 < Content-Type: application/json
+3 < Transfer-Encoding: chunked
+3 < Connection: keep-alive
+3 < Access-Control-Allow-Origin: *
+3 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+3 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+3 < Server: Jetty(9.2.9.v20150224)
+{"id":9223372036854775807,"category":{"id":0,"name":"DogBery"},"name":"doggie cool","photoUrls":["https://prnt.sc/02W52K6hu5eR"],"tags":[{"id":0,"name":"string"}],"status":"pending"}
+
+10:00:33.987 [pool-2-thread-1] INFO  com.intuit.karate - [print] {
+  "id": 9223372036854775807,
+  "category": {
+    "id": 0,
+    "name": "DogBery"
+  },
+  "name": "doggie cool",
+  "photoUrls": [
+    "https://prnt.sc/02W52K6hu5eR"
+  ],
+  "tags": [
+    {
+      "id": 0,
+      "name": "string"
+    }
+  ],
+  "status": "pending"
+}
+ 
+10:00:34.232 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<pass>> feature 1 of 2 (1 remaining) classpath:examples/pets/pets.feature
+10:00:34.266 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<fail>> feature 2 of 2 (0 remaining) classpath:examples/users/users.feature
+10:06:38.425 [main] INFO  com.intuit.karate.Runner - using system property 'karate.env': qa
+10:06:38.747 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+10:06:38.750 [main] INFO  com.intuit.karate.Suite - backed up existing 'target/karate-reports' dir to: target/karate-reports_1751033198749
+10:06:38.752 [main] DEBUG com.intuit.karate.Suite - waiting for 2 features to complete
+10:06:39.227 [pool-2-thread-2] INFO  com.intuit.karate - karate.env system property was: qa 
+10:06:39.227 [pool-2-thread-1] INFO  com.intuit.karate - karate.env system property was: qa 
+10:06:39.227 [pool-2-thread-3] INFO  com.intuit.karate - karate.env system property was: qa 
+10:06:39.246 [pool-2-thread-1] ERROR com.intuit.karate - classpath:examples/pets/pets.feature:5
+* header api_key= apiKey
+no step-definition method match found for: header api_key= apiKey
+classpath:examples/pets/pets.feature:5
+10:06:39.360 [pool-2-thread-2] DEBUG com.intuit.karate - request:
+1 > GET https://petstore.swagger.io/v2/api/users%3Fpage=2
+1 > x-api-key: reqres-free-v1
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+1 > Accept-Encoding: gzip,deflate
+
+
+10:06:39.360 [pool-2-thread-3] DEBUG com.intuit.karate - request:
+1 > POST https://petstore.swagger.io/v2/api/users/2
+1 > x-api-key: reqres-free-v1
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 29
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"name":"Testson","job":"QA"}
+
+10:06:39.510 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<fail>> feature 1 of 2 (1 remaining) classpath:examples/pets/pets.feature
+10:06:40.809 [pool-2-thread-3] DEBUG com.intuit.karate - response time in milliseconds: 1447
+1 < 404
+1 < Date: Fri, 27 Jun 2025 14:06:40 GMT
+1 < Content-Type: application/xml
+1 < Content-Length: 176
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><apiResponse><message>null for uri: http://petstore.swagger.io/v2/api/users/2</message><type>unknown</type></apiResponse>
+
+10:06:40.809 [pool-2-thread-2] DEBUG com.intuit.karate - response time in milliseconds: 1447
+1 < 404
+1 < Date: Fri, 27 Jun 2025 14:06:40 GMT
+1 < Content-Type: application/xml
+1 < Content-Length: 183
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><apiResponse><message>null for uri: http://petstore.swagger.io/v2/api/users%3Fpage=2</message><type>unknown</type></apiResponse>
+
+10:06:40.825 [pool-2-thread-3] ERROR com.intuit.karate - classpath:examples/users/users.feature:25
+Then status 201
+status code was: 404, expected: 201, response time in milliseconds: 1447, url: https://petstore.swagger.io/v2/api/users/2, response: 
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><apiResponse><message>null for uri: http://petstore.swagger.io/v2/api/users/2</message><type>unknown</type></apiResponse>
+classpath:examples/users/users.feature:25
+10:06:40.825 [pool-2-thread-2] ERROR com.intuit.karate - classpath:examples/users/users.feature:11
+Then status 200
+status code was: 404, expected: 200, response time in milliseconds: 1447, url: https://petstore.swagger.io/v2/api/users%3Fpage=2, response: 
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><apiResponse><message>null for uri: http://petstore.swagger.io/v2/api/users%3Fpage=2</message><type>unknown</type></apiResponse>
+classpath:examples/users/users.feature:11
+10:06:40.863 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<fail>> feature 2 of 2 (0 remaining) classpath:examples/users/users.feature
+10:08:13.544 [main] INFO  com.intuit.karate.Runner - using system property 'karate.env': dev
+10:08:13.876 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+10:08:13.879 [main] INFO  com.intuit.karate.Suite - backed up existing 'target/karate-reports' dir to: target/karate-reports_1751033293879
+10:08:13.881 [main] DEBUG com.intuit.karate.Suite - waiting for 2 features to complete
+10:08:14.360 [pool-2-thread-3] INFO  com.intuit.karate - karate.env system property was: dev 
+10:08:14.360 [pool-2-thread-1] INFO  com.intuit.karate - karate.env system property was: dev 
+10:08:14.360 [pool-2-thread-2] INFO  com.intuit.karate - karate.env system property was: dev 
+10:08:14.381 [pool-2-thread-1] ERROR com.intuit.karate - classpath:examples/pets/pets.feature:5
+* header api_key= apiKey
+no step-definition method match found for: header api_key= apiKey
+classpath:examples/pets/pets.feature:5
+10:08:14.498 [pool-2-thread-2] DEBUG com.intuit.karate - request:
+1 > GET https://reqres.in/api/users%3Fpage=2
+1 > x-api-key: reqres-free-v1
+1 > Host: reqres.in
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+1 > Accept-Encoding: gzip,deflate
+
+
+10:08:14.498 [pool-2-thread-3] DEBUG com.intuit.karate - request:
+1 > POST https://reqres.in/api/users/2
+1 > x-api-key: reqres-free-v1
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 29
+1 > Host: reqres.in
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"name":"Testson","job":"QA"}
+
+10:08:14.658 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<fail>> feature 1 of 2 (1 remaining) classpath:examples/pets/pets.feature
+10:08:15.809 [pool-2-thread-2] DEBUG com.intuit.karate - response time in milliseconds: 1309
+1 < 200
+1 < Date: Fri, 27 Jun 2025 14:08:15 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < Report-To: {"group":"heroku-nel","max_age":3600,"endpoints":[{"url":"https://nel.heroku.com/reports?ts=1750986160&sid=c4c9725f-1ab0-44d8-820f-430df2718e11&s=nxDsOY07c67YOMpTVjeaO9IFgtkz3bInSyjOZXxfztQ%3D"}]}
+1 < Reporting-Endpoints: heroku-nel=https://nel.heroku.com/reports?ts=1750986160&sid=c4c9725f-1ab0-44d8-820f-430df2718e11&s=nxDsOY07c67YOMpTVjeaO9IFgtkz3bInSyjOZXxfztQ%3D
+1 < Nel: {"report_to":"heroku-nel","max_age":3600,"success_fraction":0.005,"failure_fraction":0.05,"response_headers":["Via"]}
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Ratelimit-Policy: 100;w=60
+1 < Ratelimit-Limit: 100
+1 < Ratelimit-Remaining: 98
+1 < Ratelimit-Reset: 60
+1 < Etag: W/"2fb-zJ/iiAzm4zf7SruyfEtNo0xEDoY"
+1 < Via: 1.1 vegur
+1 < Cache-Control: max-age=14400
+1 < CF-Cache-Status: HIT
+1 < Age: 505
+1 < Vary: Accept-Encoding
+1 < Server: cloudflare
+1 < CF-RAY: 956583f30ab1d845-ATL
+1 < server-timing: cfL4;desc="?proto=TCP&rtt=43235&min_rtt=42863&rtt_var=16818&sent=5&recv=7&lost=0&retrans=0&sent_bytes=3107&recv_bytes=779&delivery_rate=90831&cwnd=252&unsent_bytes=0&cid=b2813a4faa9a1048&ts=95&x=0"
+{"page":1,"per_page":6,"total":12,"total_pages":2,"data":[{"id":1,"name":"cerulean","year":2000,"color":"#98B2D1","pantone_value":"15-4020"},{"id":2,"name":"fuchsia rose","year":2001,"color":"#C74375","pantone_value":"17-2031"},{"id":3,"name":"true red","year":2002,"color":"#BF1932","pantone_value":"19-1664"},{"id":4,"name":"aqua sky","year":2003,"color":"#7BC4C4","pantone_value":"14-4811"},{"id":5,"name":"tigerlily","year":2004,"color":"#E2583E","pantone_value":"17-1456"},{"id":6,"name":"blue turquoise","year":2005,"color":"#53B0AE","pantone_value":"15-5217"}],"support":{"url":"https://contentcaddy.io?utm_source=reqres&utm_medium=json&utm_campaign=referral","text":"Tired of writing endless social media content? Let Content Caddy generate it for you."}}
+
+10:08:15.992 [pool-2-thread-3] DEBUG com.intuit.karate - response time in milliseconds: 1493
+1 < 201
+1 < Date: Fri, 27 Jun 2025 14:08:16 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 79
+1 < Connection: keep-alive
+1 < CF-RAY: 956583f30e82bfed-ATL
+1 < Report-To: {"group":"heroku-nel","max_age":3600,"endpoints":[{"url":"https://nel.heroku.com/reports?ts=1751033295&sid=c4c9725f-1ab0-44d8-820f-430df2718e11&s=Ok5XzGZq5Wlb8w3TxSK426NjsVjL8kzjm33LIY9nrPc%3D"}]}
+1 < Reporting-Endpoints: heroku-nel=https://nel.heroku.com/reports?ts=1751033295&sid=c4c9725f-1ab0-44d8-820f-430df2718e11&s=Ok5XzGZq5Wlb8w3TxSK426NjsVjL8kzjm33LIY9nrPc%3D
+1 < Nel: {"report_to":"heroku-nel","max_age":3600,"success_fraction":0.005,"failure_fraction":0.05,"response_headers":["Via"]}
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Ratelimit-Policy: 100;w=60
+1 < Ratelimit-Limit: 100
+1 < Ratelimit-Remaining: 98
+1 < Ratelimit-Reset: 60
+1 < Etag: W/"4f-bwiUI8iTlqVCGCY9bj2LUTsb/Mg"
+1 < Via: 1.1 vegur
+1 < cf-cache-status: DYNAMIC
+1 < Server: cloudflare
+1 < server-timing: cfL4;desc="?proto=TCP&rtt=43893&min_rtt=43462&rtt_var=17161&sent=6&recv=7&lost=0&retrans=0&sent_bytes=3108&recv_bytes=869&delivery_rate=88756&cwnd=190&unsent_bytes=0&cid=cca400769fd86460&ts=280&x=0"
+{"name":"Testson","job":"QA","id":"631","createdAt":"2025-06-27T14:08:15.999Z"}
+
+10:08:16.041 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<pass>> feature 2 of 2 (0 remaining) classpath:examples/users/users.feature
+10:09:02.338 [main] INFO  com.intuit.karate.Runner - using system property 'karate.env': qa
+10:09:02.680 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+10:09:02.683 [main] INFO  com.intuit.karate.Suite - backed up existing 'target/karate-reports' dir to: target/karate-reports_1751033342683
+10:09:02.685 [main] DEBUG com.intuit.karate.Suite - waiting for 2 features to complete
+10:09:03.152 [pool-2-thread-2] INFO  com.intuit.karate - karate.env system property was: qa 
+10:09:03.152 [pool-2-thread-1] INFO  com.intuit.karate - karate.env system property was: qa 
+10:09:03.152 [pool-2-thread-3] INFO  com.intuit.karate - karate.env system property was: qa 
+10:09:03.171 [pool-2-thread-1] ERROR com.intuit.karate - classpath:examples/pets/pets.feature:5
+* header api_key= apiKey
+no step-definition method match found for: header api_key= apiKey
+classpath:examples/pets/pets.feature:5
+10:09:03.285 [pool-2-thread-2] DEBUG com.intuit.karate - request:
+1 > GET https://petstore.swagger.io/v2/api/users%3Fpage=2
+1 > x-api-key: 
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+1 > Accept-Encoding: gzip,deflate
+
+
+10:09:03.285 [pool-2-thread-3] DEBUG com.intuit.karate - request:
+1 > POST https://petstore.swagger.io/v2/api/users/2
+1 > x-api-key: 
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 29
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"name":"Testson","job":"QA"}
+
+10:09:03.444 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<fail>> feature 1 of 2 (1 remaining) classpath:examples/pets/pets.feature
+10:09:04.737 [pool-2-thread-2] DEBUG com.intuit.karate - response time in milliseconds: 1450
+1 < 404
+1 < Date: Fri, 27 Jun 2025 14:09:04 GMT
+1 < Content-Type: application/xml
+1 < Content-Length: 183
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><apiResponse><message>null for uri: http://petstore.swagger.io/v2/api/users%3Fpage=2</message><type>unknown</type></apiResponse>
+
+10:09:04.737 [pool-2-thread-3] DEBUG com.intuit.karate - response time in milliseconds: 1450
+1 < 404
+1 < Date: Fri, 27 Jun 2025 14:09:04 GMT
+1 < Content-Type: application/xml
+1 < Content-Length: 176
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><apiResponse><message>null for uri: http://petstore.swagger.io/v2/api/users/2</message><type>unknown</type></apiResponse>
+
+10:09:04.753 [pool-2-thread-2] ERROR com.intuit.karate - classpath:examples/users/users.feature:11
+Then status 200
+status code was: 404, expected: 200, response time in milliseconds: 1450, url: https://petstore.swagger.io/v2/api/users%3Fpage=2, response: 
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><apiResponse><message>null for uri: http://petstore.swagger.io/v2/api/users%3Fpage=2</message><type>unknown</type></apiResponse>
+classpath:examples/users/users.feature:11
+10:09:04.753 [pool-2-thread-3] ERROR com.intuit.karate - classpath:examples/users/users.feature:25
+Then status 201
+status code was: 404, expected: 201, response time in milliseconds: 1450, url: https://petstore.swagger.io/v2/api/users/2, response: 
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><apiResponse><message>null for uri: http://petstore.swagger.io/v2/api/users/2</message><type>unknown</type></apiResponse>
+classpath:examples/users/users.feature:25
+10:09:04.784 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<fail>> feature 2 of 2 (0 remaining) classpath:examples/users/users.feature
+10:10:19.568 [main] INFO  com.intuit.karate.Runner - using system property 'karate.env': qa
+10:10:19.919 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+10:10:19.923 [main] INFO  com.intuit.karate.Suite - backed up existing 'target/karate-reports' dir to: target/karate-reports_1751033419922
+10:10:19.924 [main] DEBUG com.intuit.karate.Suite - waiting for 2 features to complete
+10:10:20.389 [pool-2-thread-2] INFO  com.intuit.karate - karate.env system property was: qa 
+10:10:20.389 [pool-2-thread-1] INFO  com.intuit.karate - karate.env system property was: qa 
+10:10:20.389 [pool-2-thread-3] INFO  com.intuit.karate - karate.env system property was: qa 
+10:10:20.410 [pool-2-thread-1] ERROR com.intuit.karate - classpath:examples/pets/pets.feature:5
+* header apiKey= apiKey
+no step-definition method match found for: header apiKey= apiKey
+classpath:examples/pets/pets.feature:5
+10:10:20.529 [pool-2-thread-2] DEBUG com.intuit.karate - request:
+1 > GET https://petstore.swagger.io/v2/api/users%3Fpage=2
+1 > x-api-key: 
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+1 > Accept-Encoding: gzip,deflate
+
+
+10:10:20.529 [pool-2-thread-3] DEBUG com.intuit.karate - request:
+1 > POST https://petstore.swagger.io/v2/api/users/2
+1 > x-api-key: 
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 29
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"name":"Testson","job":"QA"}
+
+10:10:20.674 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<fail>> feature 1 of 2 (1 remaining) classpath:examples/pets/pets.feature
+10:10:21.970 [pool-2-thread-2] DEBUG com.intuit.karate - response time in milliseconds: 1439
+1 < 404
+1 < Date: Fri, 27 Jun 2025 14:10:22 GMT
+1 < Content-Type: application/xml
+1 < Content-Length: 183
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><apiResponse><message>null for uri: http://petstore.swagger.io/v2/api/users%3Fpage=2</message><type>unknown</type></apiResponse>
+
+10:10:21.972 [pool-2-thread-3] DEBUG com.intuit.karate - response time in milliseconds: 1442
+1 < 404
+1 < Date: Fri, 27 Jun 2025 14:10:22 GMT
+1 < Content-Type: application/xml
+1 < Content-Length: 176
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><apiResponse><message>null for uri: http://petstore.swagger.io/v2/api/users/2</message><type>unknown</type></apiResponse>
+
+10:10:21.984 [pool-2-thread-2] ERROR com.intuit.karate - classpath:examples/users/users.feature:11
+Then status 200
+status code was: 404, expected: 200, response time in milliseconds: 1439, url: https://petstore.swagger.io/v2/api/users%3Fpage=2, response: 
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><apiResponse><message>null for uri: http://petstore.swagger.io/v2/api/users%3Fpage=2</message><type>unknown</type></apiResponse>
+classpath:examples/users/users.feature:11
+10:10:21.984 [pool-2-thread-3] ERROR com.intuit.karate - classpath:examples/users/users.feature:25
+Then status 201
+status code was: 404, expected: 201, response time in milliseconds: 1442, url: https://petstore.swagger.io/v2/api/users/2, response: 
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><apiResponse><message>null for uri: http://petstore.swagger.io/v2/api/users/2</message><type>unknown</type></apiResponse>
+classpath:examples/users/users.feature:25
+10:10:22.030 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<fail>> feature 2 of 2 (0 remaining) classpath:examples/users/users.feature
+10:11:45.104 [main] INFO  com.intuit.karate.Runner - using system property 'karate.env': qa
+10:11:45.444 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+10:11:45.447 [main] INFO  com.intuit.karate.Suite - backed up existing 'target/karate-reports' dir to: target/karate-reports_1751033505446
+10:11:45.449 [main] DEBUG com.intuit.karate.Suite - waiting for 2 features to complete
+10:11:45.945 [pool-2-thread-1] INFO  com.intuit.karate - karate.env system property was: qa 
+10:11:45.945 [pool-2-thread-3] INFO  com.intuit.karate - karate.env system property was: qa 
+10:11:45.945 [pool-2-thread-2] INFO  com.intuit.karate - karate.env system property was: qa 
+10:11:45.963 [pool-2-thread-1] ERROR com.intuit.karate - classpath:examples/pets/pets.feature:5
+* header api_key= apiKey
+no step-definition method match found for: header api_key= apiKey
+classpath:examples/pets/pets.feature:5
+10:11:46.096 [pool-2-thread-2] DEBUG com.intuit.karate - request:
+1 > GET https://petstore.swagger.io/v2/api/users%3Fpage=2
+1 > x-api-key: 
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+1 > Accept-Encoding: gzip,deflate
+
+
+10:11:46.096 [pool-2-thread-3] DEBUG com.intuit.karate - request:
+1 > POST https://petstore.swagger.io/v2/api/users/2
+1 > x-api-key: 
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 29
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"name":"Testson","job":"QA"}
+
+10:11:46.261 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<fail>> feature 1 of 2 (1 remaining) classpath:examples/pets/pets.feature
+10:11:47.537 [pool-2-thread-3] DEBUG com.intuit.karate - response time in milliseconds: 1439
+1 < 404
+1 < Date: Fri, 27 Jun 2025 14:11:47 GMT
+1 < Content-Type: application/xml
+1 < Content-Length: 176
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><apiResponse><message>null for uri: http://petstore.swagger.io/v2/api/users/2</message><type>unknown</type></apiResponse>
+
+10:11:47.543 [pool-2-thread-2] DEBUG com.intuit.karate - response time in milliseconds: 1447
+1 < 404
+1 < Date: Fri, 27 Jun 2025 14:11:47 GMT
+1 < Content-Type: application/xml
+1 < Content-Length: 183
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><apiResponse><message>null for uri: http://petstore.swagger.io/v2/api/users%3Fpage=2</message><type>unknown</type></apiResponse>
+
+10:11:47.562 [pool-2-thread-3] ERROR com.intuit.karate - classpath:examples/users/users.feature:25
+Then status 201
+status code was: 404, expected: 201, response time in milliseconds: 1439, url: https://petstore.swagger.io/v2/api/users/2, response: 
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><apiResponse><message>null for uri: http://petstore.swagger.io/v2/api/users/2</message><type>unknown</type></apiResponse>
+classpath:examples/users/users.feature:25
+10:11:47.562 [pool-2-thread-2] ERROR com.intuit.karate - classpath:examples/users/users.feature:11
+Then status 200
+status code was: 404, expected: 200, response time in milliseconds: 1447, url: https://petstore.swagger.io/v2/api/users%3Fpage=2, response: 
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><apiResponse><message>null for uri: http://petstore.swagger.io/v2/api/users%3Fpage=2</message><type>unknown</type></apiResponse>
+classpath:examples/users/users.feature:11
+10:11:47.599 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<fail>> feature 2 of 2 (0 remaining) classpath:examples/users/users.feature
+10:13:24.518 [main] INFO  com.intuit.karate.Runner - using system property 'karate.env': qa
+10:13:24.839 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+10:13:24.842 [main] INFO  com.intuit.karate.Suite - backed up existing 'target/karate-reports' dir to: target/karate-reports_1751033604841
+10:13:24.844 [main] DEBUG com.intuit.karate.Suite - waiting for 2 features to complete
+10:13:25.331 [pool-2-thread-2] INFO  com.intuit.karate - karate.env system property was: qa 
+10:13:25.331 [pool-2-thread-3] INFO  com.intuit.karate - karate.env system property was: qa 
+10:13:25.331 [pool-2-thread-1] INFO  com.intuit.karate - karate.env system property was: qa 
+10:13:25.347 [pool-2-thread-1] ERROR com.intuit.karate - classpath:examples/pets/pets.feature:5
+* header x-api-key= apiKey
+no step-definition method match found for: header x-api-key= apiKey
+classpath:examples/pets/pets.feature:5
+10:13:25.465 [pool-2-thread-2] DEBUG com.intuit.karate - request:
+1 > GET https://petstore.swagger.io/v2/api/users%3Fpage=2
+1 > x-api-key: 
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+1 > Accept-Encoding: gzip,deflate
+
+
+10:13:25.465 [pool-2-thread-3] DEBUG com.intuit.karate - request:
+1 > POST https://petstore.swagger.io/v2/api/users/2
+1 > x-api-key: 
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 29
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"name":"Testson","job":"QA"}
+
+10:13:25.610 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<fail>> feature 1 of 2 (1 remaining) classpath:examples/pets/pets.feature
+10:13:26.905 [pool-2-thread-2] DEBUG com.intuit.karate - response time in milliseconds: 1438
+1 < 404
+1 < Date: Fri, 27 Jun 2025 14:13:26 GMT
+1 < Content-Type: application/xml
+1 < Content-Length: 183
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><apiResponse><message>null for uri: http://petstore.swagger.io/v2/api/users%3Fpage=2</message><type>unknown</type></apiResponse>
+
+10:13:26.905 [pool-2-thread-3] DEBUG com.intuit.karate - response time in milliseconds: 1438
+1 < 404
+1 < Date: Fri, 27 Jun 2025 14:13:26 GMT
+1 < Content-Type: application/xml
+1 < Content-Length: 176
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><apiResponse><message>null for uri: http://petstore.swagger.io/v2/api/users/2</message><type>unknown</type></apiResponse>
+
+10:13:26.923 [pool-2-thread-2] ERROR com.intuit.karate - classpath:examples/users/users.feature:11
+Then status 200
+status code was: 404, expected: 200, response time in milliseconds: 1438, url: https://petstore.swagger.io/v2/api/users%3Fpage=2, response: 
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><apiResponse><message>null for uri: http://petstore.swagger.io/v2/api/users%3Fpage=2</message><type>unknown</type></apiResponse>
+classpath:examples/users/users.feature:11
+10:13:26.923 [pool-2-thread-3] ERROR com.intuit.karate - classpath:examples/users/users.feature:25
+Then status 201
+status code was: 404, expected: 201, response time in milliseconds: 1438, url: https://petstore.swagger.io/v2/api/users/2, response: 
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><apiResponse><message>null for uri: http://petstore.swagger.io/v2/api/users/2</message><type>unknown</type></apiResponse>
+classpath:examples/users/users.feature:25
+10:13:26.978 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<fail>> feature 2 of 2 (0 remaining) classpath:examples/users/users.feature
+10:28:51.993 [main] INFO  com.intuit.karate.Runner - using system property 'karate.env': qa
+10:28:52.340 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+10:28:52.344 [main] INFO  com.intuit.karate.Suite - backed up existing 'target/karate-reports' dir to: target/karate-reports_1751034532343
+10:28:52.345 [main] DEBUG com.intuit.karate.Suite - waiting for 2 features to complete
+10:28:52.827 [pool-2-thread-1] INFO  com.intuit.karate - karate.env system property was: qa 
+10:28:52.827 [pool-2-thread-2] INFO  com.intuit.karate - karate.env system property was: qa 
+10:28:52.827 [pool-2-thread-3] INFO  com.intuit.karate - karate.env system property was: qa 
+10:28:52.956 [pool-2-thread-2] DEBUG com.intuit.karate - request:
+1 > GET https://petstore.swagger.io/v2/api/users%3Fpage=2
+1 > x-api-key: 
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+1 > Accept-Encoding: gzip,deflate
+
+
+10:28:52.956 [pool-2-thread-3] DEBUG com.intuit.karate - request:
+1 > POST https://petstore.swagger.io/v2/api/users/2
+1 > x-api-key: 
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 29
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"name":"Testson","job":"QA"}
+
+10:28:52.956 [pool-2-thread-1] DEBUG com.intuit.karate - request:
+1 > POST https://petstore.swagger.io/v2/pet
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 164
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"id":0,"category":{"id":0,"name":"DogBery"},"name":"doggie cool","photoUrls":["https:\/\/prnt.sc\/02W52K6hu5eR"],"tags":[{"id":0,"name":"string"}],"status":"sold"}
+
+10:28:54.347 [pool-2-thread-2] DEBUG com.intuit.karate - response time in milliseconds: 1389
+1 < 404
+1 < Date: Fri, 27 Jun 2025 14:28:54 GMT
+1 < Content-Type: application/xml
+1 < Content-Length: 183
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><apiResponse><message>null for uri: http://petstore.swagger.io/v2/api/users%3Fpage=2</message><type>unknown</type></apiResponse>
+
+10:28:54.347 [pool-2-thread-3] DEBUG com.intuit.karate - response time in milliseconds: 1389
+1 < 404
+1 < Date: Fri, 27 Jun 2025 14:28:54 GMT
+1 < Content-Type: application/xml
+1 < Content-Length: 176
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><apiResponse><message>null for uri: http://petstore.swagger.io/v2/api/users/2</message><type>unknown</type></apiResponse>
+
+10:28:54.357 [pool-2-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 1400
+1 < 200
+1 < Date: Fri, 27 Jun 2025 14:28:54 GMT
+1 < Content-Type: application/json
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+{"id":9223372036854775807,"category":{"id":0,"name":"DogBery"},"name":"doggie cool","photoUrls":["https://prnt.sc/02W52K6hu5eR"],"tags":[{"id":0,"name":"string"}],"status":"sold"}
+
+10:28:54.362 [pool-2-thread-1] INFO  com.intuit.karate - [print] My new pet is:  9223372036854775807 
+10:28:54.363 [pool-2-thread-2] ERROR com.intuit.karate - classpath:examples/users/users.feature:11
+Then status 200
+status code was: 404, expected: 200, response time in milliseconds: 1389, url: https://petstore.swagger.io/v2/api/users%3Fpage=2, response: 
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><apiResponse><message>null for uri: http://petstore.swagger.io/v2/api/users%3Fpage=2</message><type>unknown</type></apiResponse>
+classpath:examples/users/users.feature:11
+10:28:54.363 [pool-2-thread-3] ERROR com.intuit.karate - classpath:examples/users/users.feature:25
+Then status 201
+status code was: 404, expected: 201, response time in milliseconds: 1389, url: https://petstore.swagger.io/v2/api/users/2, response: 
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><apiResponse><message>null for uri: http://petstore.swagger.io/v2/api/users/2</message><type>unknown</type></apiResponse>
+classpath:examples/users/users.feature:25
+10:28:54.367 [pool-2-thread-1] DEBUG com.intuit.karate - request:
+2 > GET https://petstore.swagger.io/v2/pet/9223372036854775807
+2 > Host: petstore.swagger.io
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+2 > Accept-Encoding: gzip,deflate
+
+
+10:28:54.554 [pool-2-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 187
+2 < 200
+2 < Date: Fri, 27 Jun 2025 14:28:54 GMT
+2 < Content-Type: application/json
+2 < Transfer-Encoding: chunked
+2 < Connection: keep-alive
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+2 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+2 < Server: Jetty(9.2.9.v20150224)
+{"id":9223372036854775807,"category":{"id":0,"name":"DogBery"},"name":"doggie cool","photoUrls":["https://prnt.sc/02W52K6hu5eR"],"tags":[{"id":0,"name":"string"}],"status":"sold"}
+
+10:28:54.567 [pool-2-thread-1] DEBUG com.intuit.karate - request:
+3 > PUT https://petstore.swagger.io/v2/pet
+3 > Content-Type: application/json; charset=UTF-8
+3 > Content-Length: 185
+3 > Host: petstore.swagger.io
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+3 > Accept-Encoding: gzip,deflate
+{"id":9223372036854775807,"category":{"id":0,"name":"DogBery"},"name":"doggie cool","photoUrls":["https:\/\/prnt.sc\/02W52K6hu5eR"],"tags":[{"id":0,"name":"string"}],"status":"pending"}
+
+10:28:54.741 [pool-2-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 174
+3 < 200
+3 < Date: Fri, 27 Jun 2025 14:28:54 GMT
+3 < Content-Type: application/json
+3 < Transfer-Encoding: chunked
+3 < Connection: keep-alive
+3 < Access-Control-Allow-Origin: *
+3 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+3 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+3 < Server: Jetty(9.2.9.v20150224)
+{"id":9223372036854775807,"category":{"id":0,"name":"DogBery"},"name":"doggie cool","photoUrls":["https://prnt.sc/02W52K6hu5eR"],"tags":[{"id":0,"name":"string"}],"status":"pending"}
+
+10:28:54.744 [pool-2-thread-1] INFO  com.intuit.karate - [print] {
+  "id": 9223372036854775807,
+  "category": {
+    "id": 0,
+    "name": "DogBery"
+  },
+  "name": "doggie cool",
+  "photoUrls": [
+    "https://prnt.sc/02W52K6hu5eR"
+  ],
+  "tags": [
+    {
+      "id": 0,
+      "name": "string"
+    }
+  ],
+  "status": "pending"
+}
+ 
+10:28:54.746 [pool-2-thread-1] DEBUG com.intuit.karate - request:
+4 > DELETE https://petstore.swagger.io/v2/pet/9223372036854775807
+4 > Host: petstore.swagger.io
+4 > Connection: Keep-Alive
+4 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+4 > Accept-Encoding: gzip,deflate
+
+
+10:28:54.934 [pool-2-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 187
+4 < 200
+4 < Date: Fri, 27 Jun 2025 14:28:54 GMT
+4 < Content-Type: application/json
+4 < Transfer-Encoding: chunked
+4 < Connection: keep-alive
+4 < Access-Control-Allow-Origin: *
+4 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+4 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+4 < Server: Jetty(9.2.9.v20150224)
+{"code":200,"type":"unknown","message":"9223372036854775807"}
+
+10:28:54.937 [pool-2-thread-1] ERROR com.intuit.karate - classpath:examples/pets/pets.feature:54
+Then satus 200
+no step-definition method match found for: satus 200
+classpath:examples/pets/pets.feature:54
+10:28:55.192 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<fail>> feature 1 of 2 (1 remaining) classpath:examples/pets/pets.feature
+10:28:55.221 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<fail>> feature 2 of 2 (0 remaining) classpath:examples/users/users.feature
+10:31:22.704 [main] INFO  com.intuit.karate.Runner - using system property 'karate.env': qa
+10:31:23.092 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+10:31:23.097 [main] INFO  com.intuit.karate.Suite - backed up existing 'target/karate-reports' dir to: target/karate-reports_1751034683095
+10:31:23.099 [main] DEBUG com.intuit.karate.Suite - waiting for 2 features to complete
+10:31:23.627 [pool-2-thread-2] INFO  com.intuit.karate - karate.env system property was: qa 
+10:31:23.627 [pool-2-thread-1] INFO  com.intuit.karate - karate.env system property was: qa 
+10:31:23.627 [pool-2-thread-3] INFO  com.intuit.karate - karate.env system property was: qa 
+10:31:23.758 [pool-2-thread-2] DEBUG com.intuit.karate - request:
+1 > GET https://petstore.swagger.io/v2/api/users%3Fpage=2
+1 > x-api-key: test_beginer
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+1 > Accept-Encoding: gzip,deflate
+
+
+10:31:23.759 [pool-2-thread-1] DEBUG com.intuit.karate - request:
+1 > POST https://petstore.swagger.io/v2/pet
+1 > api_key: test_beginer
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 164
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"id":0,"category":{"id":0,"name":"DogBery"},"name":"doggie cool","photoUrls":["https:\/\/prnt.sc\/02W52K6hu5eR"],"tags":[{"id":0,"name":"string"}],"status":"sold"}
+
+10:31:23.759 [pool-2-thread-3] DEBUG com.intuit.karate - request:
+1 > POST https://petstore.swagger.io/v2/api/users/2
+1 > x-api-key: test_beginer
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 29
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"name":"Testson","job":"QA"}
+
+10:31:25.200 [pool-2-thread-3] DEBUG com.intuit.karate - response time in milliseconds: 1439
+1 < 404
+1 < Date: Fri, 27 Jun 2025 14:31:25 GMT
+1 < Content-Type: application/xml
+1 < Content-Length: 176
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><apiResponse><message>null for uri: http://petstore.swagger.io/v2/api/users/2</message><type>unknown</type></apiResponse>
+
+10:31:25.200 [pool-2-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 1439
+1 < 200
+1 < Date: Fri, 27 Jun 2025 14:31:25 GMT
+1 < Content-Type: application/json
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+{"id":9223372036854775807,"category":{"id":0,"name":"DogBery"},"name":"doggie cool","photoUrls":["https://prnt.sc/02W52K6hu5eR"],"tags":[{"id":0,"name":"string"}],"status":"sold"}
+
+10:31:25.200 [pool-2-thread-2] DEBUG com.intuit.karate - response time in milliseconds: 1441
+1 < 404
+1 < Date: Fri, 27 Jun 2025 14:31:25 GMT
+1 < Content-Type: application/xml
+1 < Content-Length: 183
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><apiResponse><message>null for uri: http://petstore.swagger.io/v2/api/users%3Fpage=2</message><type>unknown</type></apiResponse>
+
+10:31:25.207 [pool-2-thread-1] INFO  com.intuit.karate - [print] My new pet is:  9223372036854775807 
+10:31:25.212 [pool-2-thread-1] DEBUG com.intuit.karate - request:
+2 > GET https://petstore.swagger.io/v2/pet/9223372036854775807
+2 > Host: petstore.swagger.io
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+2 > Accept-Encoding: gzip,deflate
+
+
+10:31:25.213 [pool-2-thread-2] ERROR com.intuit.karate - classpath:examples/users/users.feature:11
+Then status 200
+status code was: 404, expected: 200, response time in milliseconds: 1441, url: https://petstore.swagger.io/v2/api/users%3Fpage=2, response: 
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><apiResponse><message>null for uri: http://petstore.swagger.io/v2/api/users%3Fpage=2</message><type>unknown</type></apiResponse>
+classpath:examples/users/users.feature:11
+10:31:25.213 [pool-2-thread-3] ERROR com.intuit.karate - classpath:examples/users/users.feature:25
+Then status 201
+status code was: 404, expected: 201, response time in milliseconds: 1439, url: https://petstore.swagger.io/v2/api/users/2, response: 
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><apiResponse><message>null for uri: http://petstore.swagger.io/v2/api/users/2</message><type>unknown</type></apiResponse>
+classpath:examples/users/users.feature:25
+10:31:25.396 [pool-2-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 183
+2 < 200
+2 < Date: Fri, 27 Jun 2025 14:31:25 GMT
+2 < Content-Type: application/json
+2 < Transfer-Encoding: chunked
+2 < Connection: keep-alive
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+2 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+2 < Server: Jetty(9.2.9.v20150224)
+{"id":9223372036854775807,"category":{"id":0,"name":"DogBery"},"name":"doggie cool","photoUrls":["https://prnt.sc/02W52K6hu5eR"],"tags":[{"id":0,"name":"string"}],"status":"sold"}
+
+10:31:25.407 [pool-2-thread-1] DEBUG com.intuit.karate - request:
+3 > PUT https://petstore.swagger.io/v2/pet
+3 > Content-Type: application/json; charset=UTF-8
+3 > Content-Length: 185
+3 > Host: petstore.swagger.io
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+3 > Accept-Encoding: gzip,deflate
+{"id":9223372036854775807,"category":{"id":0,"name":"DogBery"},"name":"doggie cool","photoUrls":["https:\/\/prnt.sc\/02W52K6hu5eR"],"tags":[{"id":0,"name":"string"}],"status":"pending"}
+
+10:31:25.576 [pool-2-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 168
+3 < 200
+3 < Date: Fri, 27 Jun 2025 14:31:25 GMT
+3 < Content-Type: application/json
+3 < Transfer-Encoding: chunked
+3 < Connection: keep-alive
+3 < Access-Control-Allow-Origin: *
+3 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+3 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+3 < Server: Jetty(9.2.9.v20150224)
+{"id":9223372036854775807,"category":{"id":0,"name":"DogBery"},"name":"doggie cool","photoUrls":["https://prnt.sc/02W52K6hu5eR"],"tags":[{"id":0,"name":"string"}],"status":"pending"}
+
+10:31:25.579 [pool-2-thread-1] INFO  com.intuit.karate - [print] {
+  "id": 9223372036854775807,
+  "category": {
+    "id": 0,
+    "name": "DogBery"
+  },
+  "name": "doggie cool",
+  "photoUrls": [
+    "https://prnt.sc/02W52K6hu5eR"
+  ],
+  "tags": [
+    {
+      "id": 0,
+      "name": "string"
+    }
+  ],
+  "status": "pending"
+}
+ 
+10:31:25.582 [pool-2-thread-1] DEBUG com.intuit.karate - request:
+4 > DELETE https://petstore.swagger.io/v2/pet/9223372036854775807
+4 > Host: petstore.swagger.io
+4 > Connection: Keep-Alive
+4 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+4 > Accept-Encoding: gzip,deflate
+
+
+10:31:25.754 [pool-2-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 171
+4 < 200
+4 < Date: Fri, 27 Jun 2025 14:31:25 GMT
+4 < Content-Type: application/json
+4 < Transfer-Encoding: chunked
+4 < Connection: keep-alive
+4 < Access-Control-Allow-Origin: *
+4 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+4 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+4 < Server: Jetty(9.2.9.v20150224)
+{"code":200,"type":"unknown","message":"9223372036854775807"}
+
+10:31:25.756 [pool-2-thread-1] ERROR com.intuit.karate - classpath:examples/pets/pets.feature:55
+Then satus 200
+no step-definition method match found for: satus 200
+classpath:examples/pets/pets.feature:55
+10:31:26.015 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<fail>> feature 1 of 2 (1 remaining) classpath:examples/pets/pets.feature
+10:31:26.046 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<fail>> feature 2 of 2 (0 remaining) classpath:examples/users/users.feature
+22:00:52.738 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+22:00:53.218 [main] INFO  com.intuit.karate - karate.env system property was: null 
+22:00:53.366 [main] DEBUG com.intuit.karate - request:
+1 > POST https://petstore.swagger.io/v2/pet
+1 > api_key: test_beginer
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 164
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"id":0,"category":{"id":0,"name":"DogBery"},"name":"doggie cool","photoUrls":["https:\/\/prnt.sc\/02W52K6hu5eR"],"tags":[{"id":0,"name":"string"}],"status":"sold"}
+
+22:01:01.961 [main] DEBUG com.intuit.karate - response time in milliseconds: 8587
+1 < 200
+1 < Date: Sun, 24 Aug 2025 02:01:01 GMT
+1 < Content-Type: application/json
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+{"id":9222968140497181133,"category":{"id":0,"name":"DogBery"},"name":"doggie cool","photoUrls":["https://prnt.sc/02W52K6hu5eR"],"tags":[{"id":0,"name":"string"}],"status":"sold"}
+
+22:01:01.988 [main] INFO  com.intuit.karate - [print] My new pet is:  9222968140497181133 
+22:01:01.996 [main] DEBUG com.intuit.karate - request:
+2 > GET https://petstore.swagger.io/v2/pet/9222968140497181133
+2 > Host: petstore.swagger.io
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+2 > Accept-Encoding: gzip,deflate
+
+
+22:01:02.188 [main] DEBUG com.intuit.karate - response time in milliseconds: 191
+2 < 200
+2 < Date: Sun, 24 Aug 2025 02:01:02 GMT
+2 < Content-Type: application/json
+2 < Transfer-Encoding: chunked
+2 < Connection: keep-alive
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+2 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+2 < Server: Jetty(9.2.9.v20150224)
+{"id":9222968140497181133,"category":{"id":0,"name":"DogBery"},"name":"doggie cool","photoUrls":["https://prnt.sc/02W52K6hu5eR"],"tags":[{"id":0,"name":"string"}],"status":"sold"}
+
+22:01:02.206 [main] DEBUG com.intuit.karate - request:
+3 > PUT https://petstore.swagger.io/v2/pet
+3 > Content-Type: application/json; charset=UTF-8
+3 > Content-Length: 185
+3 > Host: petstore.swagger.io
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+3 > Accept-Encoding: gzip,deflate
+{"id":9222968140497181133,"category":{"id":0,"name":"DogBery"},"name":"doggie cool","photoUrls":["https:\/\/prnt.sc\/02W52K6hu5eR"],"tags":[{"id":0,"name":"string"}],"status":"pending"}
+
+22:01:02.398 [main] DEBUG com.intuit.karate - response time in milliseconds: 192
+3 < 200
+3 < Date: Sun, 24 Aug 2025 02:01:02 GMT
+3 < Content-Type: application/json
+3 < Transfer-Encoding: chunked
+3 < Connection: keep-alive
+3 < Access-Control-Allow-Origin: *
+3 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+3 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+3 < Server: Jetty(9.2.9.v20150224)
+{"id":9222968140497181133,"category":{"id":0,"name":"DogBery"},"name":"doggie cool","photoUrls":["https://prnt.sc/02W52K6hu5eR"],"tags":[{"id":0,"name":"string"}],"status":"pending"}
+
+22:01:02.400 [main] INFO  com.intuit.karate - [print] {
+  "id": 9222968140497181133,
+  "category": {
+    "id": 0,
+    "name": "DogBery"
+  },
+  "name": "doggie cool",
+  "photoUrls": [
+    "https://prnt.sc/02W52K6hu5eR"
+  ],
+  "tags": [
+    {
+      "id": 0,
+      "name": "string"
+    }
+  ],
+  "status": "pending"
+}
+ 
+22:01:02.402 [main] DEBUG com.intuit.karate - request:
+4 > DELETE https://petstore.swagger.io/v2/pet/9222968140497181133
+4 > Host: petstore.swagger.io
+4 > Connection: Keep-Alive
+4 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+4 > Accept-Encoding: gzip,deflate
+
+
+22:01:02.579 [main] DEBUG com.intuit.karate - response time in milliseconds: 177
+4 < 200
+4 < Date: Sun, 24 Aug 2025 02:01:02 GMT
+4 < Content-Type: application/json
+4 < Transfer-Encoding: chunked
+4 < Connection: keep-alive
+4 < Access-Control-Allow-Origin: *
+4 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+4 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+4 < Server: Jetty(9.2.9.v20150224)
+{"code":200,"type":"unknown","message":"9222968140497181133"}
+
+22:01:02.581 [main] ERROR com.intuit.karate - classpath:examples/pets/pets.feature:55
+Then satus 200
+no step-definition method match found for: satus 200
+classpath:examples/pets/pets.feature:55
+22:01:48.772 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+22:01:48.777 [main] INFO  com.intuit.karate.Suite - backed up existing 'target/karate-reports' dir to: target/karate-reports_1756000908776
+22:01:48.780 [main] DEBUG com.intuit.karate.Suite - waiting for 2 features to complete
+22:01:49.259 [pool-1-thread-1] INFO  com.intuit.karate - karate.env system property was: null 
+22:01:49.259 [pool-1-thread-2] INFO  com.intuit.karate - karate.env system property was: null 
+22:01:49.259 [pool-1-thread-3] INFO  com.intuit.karate - karate.env system property was: null 
+22:01:49.361 [pool-1-thread-2] DEBUG com.intuit.karate - request:
+1 > GET https://petstore.swagger.io/v2/api/users%3Fpage=2
+1 > x-api-key: test_beginer
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+1 > Accept-Encoding: gzip,deflate
+
+
+22:01:49.361 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+1 > POST https://petstore.swagger.io/v2/pet
+1 > api_key: test_beginer
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 164
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"id":0,"category":{"id":0,"name":"DogBery"},"name":"doggie cool","photoUrls":["https:\/\/prnt.sc\/02W52K6hu5eR"],"tags":[{"id":0,"name":"string"}],"status":"sold"}
+
+22:01:49.361 [pool-1-thread-3] DEBUG com.intuit.karate - request:
+1 > POST https://petstore.swagger.io/v2/api/users/2
+1 > x-api-key: test_beginer
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 29
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"name":"Testson","job":"QA"}
+
+22:01:49.683 [pool-1-thread-2] DEBUG com.intuit.karate - response time in milliseconds: 318
+1 < 404
+1 < Date: Sun, 24 Aug 2025 02:01:49 GMT
+1 < Content-Type: application/xml
+1 < Content-Length: 183
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><apiResponse><message>null for uri: http://petstore.swagger.io/v2/api/users%3Fpage=2</message><type>unknown</type></apiResponse>
+
+22:01:49.683 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 318
+1 < 200
+1 < Date: Sun, 24 Aug 2025 02:01:49 GMT
+1 < Content-Type: application/json
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+{"id":9222968140497181140,"category":{"id":0,"name":"DogBery"},"name":"doggie cool","photoUrls":["https://prnt.sc/02W52K6hu5eR"],"tags":[{"id":0,"name":"string"}],"status":"sold"}
+
+22:01:49.687 [pool-1-thread-3] DEBUG com.intuit.karate - response time in milliseconds: 326
+1 < 404
+1 < Date: Sun, 24 Aug 2025 02:01:49 GMT
+1 < Content-Type: application/xml
+1 < Content-Length: 176
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><apiResponse><message>null for uri: http://petstore.swagger.io/v2/api/users/2</message><type>unknown</type></apiResponse>
+
+22:01:49.689 [pool-1-thread-1] INFO  com.intuit.karate - [print] My new pet is:  9222968140497181140 
+22:01:49.694 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+2 > GET https://petstore.swagger.io/v2/pet/9222968140497181140
+2 > Host: petstore.swagger.io
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+2 > Accept-Encoding: gzip,deflate
+
+
+22:01:49.695 [pool-1-thread-2] ERROR com.intuit.karate - classpath:examples/users/users.feature:11
+Then status 200
+status code was: 404, expected: 200, response time in milliseconds: 318, url: https://petstore.swagger.io/v2/api/users%3Fpage=2, response: 
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><apiResponse><message>null for uri: http://petstore.swagger.io/v2/api/users%3Fpage=2</message><type>unknown</type></apiResponse>
+classpath:examples/users/users.feature:11
+22:01:49.695 [pool-1-thread-3] ERROR com.intuit.karate - classpath:examples/users/users.feature:25
+Then status 201
+status code was: 404, expected: 201, response time in milliseconds: 326, url: https://petstore.swagger.io/v2/api/users/2, response: 
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><apiResponse><message>null for uri: http://petstore.swagger.io/v2/api/users/2</message><type>unknown</type></apiResponse>
+classpath:examples/users/users.feature:25
+22:01:49.917 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 222
+2 < 404
+2 < Date: Sun, 24 Aug 2025 02:01:49 GMT
+2 < Content-Type: application/json
+2 < Transfer-Encoding: chunked
+2 < Connection: keep-alive
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+2 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+2 < Server: Jetty(9.2.9.v20150224)
+{"code":1,"type":"error","message":"Pet not found"}
+
+22:01:49.918 [pool-1-thread-1] ERROR com.intuit.karate - classpath:examples/pets/pets.feature:40
+Then status 200
+status code was: 404, expected: 200, response time in milliseconds: 222, url: https://petstore.swagger.io/v2/pet/9222968140497181140, response: 
+{"code":1,"type":"error","message":"Pet not found"}
+classpath:examples/pets/pets.feature:40
+22:01:50.194 [pool-2-thread-1] INFO  com.intuit.karate.Suite - <<fail>> feature 1 of 2 (1 remaining) classpath:examples/pets/pets.feature
+22:01:50.224 [pool-2-thread-1] INFO  com.intuit.karate.Suite - <<fail>> feature 2 of 2 (0 remaining) classpath:examples/users/users.feature
+22:21:52.274 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+22:21:52.279 [main] INFO  com.intuit.karate.Suite - backed up existing 'target/karate-reports' dir to: target/karate-reports_1756002112278
+22:21:52.281 [main] DEBUG com.intuit.karate.Suite - waiting for 2 features to complete
+22:21:52.776 [pool-2-thread-3] INFO  com.intuit.karate - karate.env system property was: null 
+22:21:52.776 [pool-2-thread-2] INFO  com.intuit.karate - karate.env system property was: null 
+22:21:52.776 [pool-2-thread-1] INFO  com.intuit.karate - karate.env system property was: null 
+22:21:52.966 [pool-2-thread-2] DEBUG com.intuit.karate - request:
+1 > GET https://petstore.swagger.io/v2/api/users%3Fpage=2
+1 > x-api-key: test_beginer
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+1 > Accept-Encoding: gzip,deflate
+
+
+22:21:52.966 [pool-2-thread-3] DEBUG com.intuit.karate - request:
+1 > POST https://petstore.swagger.io/v2/api/users/2
+1 > x-api-key: test_beginer
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 29
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"name":"Testson","job":"QA"}
+
+22:21:52.966 [pool-2-thread-1] DEBUG com.intuit.karate - request:
+1 > POST https://petstore.swagger.io/v2/pet
+1 > api_key: test_beginer
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 164
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"id":0,"category":{"id":0,"name":"DogBery"},"name":"doggie cool","photoUrls":["https:\/\/prnt.sc\/02W52K6hu5eR"],"tags":[{"id":0,"name":"string"}],"status":"sold"}
+
+22:21:54.428 [pool-2-thread-2] DEBUG com.intuit.karate - response time in milliseconds: 1461
+1 < 404
+1 < Date: Sun, 24 Aug 2025 02:21:54 GMT
+1 < Content-Type: application/xml
+1 < Content-Length: 183
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><apiResponse><message>null for uri: http://petstore.swagger.io/v2/api/users%3Fpage=2</message><type>unknown</type></apiResponse>
+
+22:21:54.428 [pool-2-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 1460
+1 < 200
+1 < Date: Sun, 24 Aug 2025 02:21:54 GMT
+1 < Content-Type: application/json
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+{"id":9223372016900011712,"category":{"id":0,"name":"DogBery"},"name":"doggie cool","photoUrls":["https://prnt.sc/02W52K6hu5eR"],"tags":[{"id":0,"name":"string"}],"status":"sold"}
+
+22:21:54.428 [pool-2-thread-3] DEBUG com.intuit.karate - response time in milliseconds: 1462
+1 < 404
+1 < Date: Sun, 24 Aug 2025 02:21:54 GMT
+1 < Content-Type: application/xml
+1 < Content-Length: 176
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><apiResponse><message>null for uri: http://petstore.swagger.io/v2/api/users/2</message><type>unknown</type></apiResponse>
+
+22:21:54.437 [pool-2-thread-1] INFO  com.intuit.karate - [print] My new pet is:  9223372016900011712 
+22:21:54.443 [pool-2-thread-1] DEBUG com.intuit.karate - request:
+2 > GET https://petstore.swagger.io/v2/pet/9223372016900011712
+2 > Host: petstore.swagger.io
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+2 > Accept-Encoding: gzip,deflate
+
+
+22:21:54.443 [pool-2-thread-2] ERROR com.intuit.karate - classpath:examples/users/users.feature:11
+Then status 200
+status code was: 404, expected: 200, response time in milliseconds: 1461, url: https://petstore.swagger.io/v2/api/users%3Fpage=2, response: 
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><apiResponse><message>null for uri: http://petstore.swagger.io/v2/api/users%3Fpage=2</message><type>unknown</type></apiResponse>
+classpath:examples/users/users.feature:11
+22:21:54.443 [pool-2-thread-3] ERROR com.intuit.karate - classpath:examples/users/users.feature:25
+Then status 201
+status code was: 404, expected: 201, response time in milliseconds: 1462, url: https://petstore.swagger.io/v2/api/users/2, response: 
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><apiResponse><message>null for uri: http://petstore.swagger.io/v2/api/users/2</message><type>unknown</type></apiResponse>
+classpath:examples/users/users.feature:25
+22:21:54.609 [pool-2-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 166
+2 < 200
+2 < Date: Sun, 24 Aug 2025 02:21:54 GMT
+2 < Content-Type: application/json
+2 < Transfer-Encoding: chunked
+2 < Connection: keep-alive
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+2 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+2 < Server: Jetty(9.2.9.v20150224)
+{"id":9223372016900011712,"category":{"id":0,"name":"DogBery"},"name":"doggie cool","photoUrls":["https://prnt.sc/02W52K6hu5eR"],"tags":[{"id":0,"name":"string"}],"status":"sold"}
+
+22:21:54.616 [pool-2-thread-1] DEBUG com.intuit.karate - request:
+3 > PUT https://petstore.swagger.io/v2/pet
+3 > Content-Type: application/json; charset=UTF-8
+3 > Content-Length: 185
+3 > Host: petstore.swagger.io
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+3 > Accept-Encoding: gzip,deflate
+{"id":9223372016900011712,"category":{"id":0,"name":"DogBery"},"name":"doggie cool","photoUrls":["https:\/\/prnt.sc\/02W52K6hu5eR"],"tags":[{"id":0,"name":"string"}],"status":"pending"}
+
+22:21:54.796 [pool-2-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 180
+3 < 200
+3 < Date: Sun, 24 Aug 2025 02:21:54 GMT
+3 < Content-Type: application/json
+3 < Transfer-Encoding: chunked
+3 < Connection: keep-alive
+3 < Access-Control-Allow-Origin: *
+3 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+3 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+3 < Server: Jetty(9.2.9.v20150224)
+{"id":9223372016900011712,"category":{"id":0,"name":"DogBery"},"name":"doggie cool","photoUrls":["https://prnt.sc/02W52K6hu5eR"],"tags":[{"id":0,"name":"string"}],"status":"pending"}
+
+22:21:54.797 [pool-2-thread-1] INFO  com.intuit.karate - [print] {
+  "id": 9223372016900011712,
+  "category": {
+    "id": 0,
+    "name": "DogBery"
+  },
+  "name": "doggie cool",
+  "photoUrls": [
+    "https://prnt.sc/02W52K6hu5eR"
+  ],
+  "tags": [
+    {
+      "id": 0,
+      "name": "string"
+    }
+  ],
+  "status": "pending"
+}
+ 
+22:21:54.799 [pool-2-thread-1] DEBUG com.intuit.karate - request:
+4 > DELETE https://petstore.swagger.io/v2/pet/9223372016900011712
+4 > Host: petstore.swagger.io
+4 > Connection: Keep-Alive
+4 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+4 > Accept-Encoding: gzip,deflate
+
+
+22:21:54.979 [pool-2-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 180
+4 < 404
+4 < Date: Sun, 24 Aug 2025 02:21:54 GMT
+4 < Content-Length: 0
+4 < Connection: keep-alive
+4 < Access-Control-Allow-Origin: *
+4 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+4 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+4 < Server: Jetty(9.2.9.v20150224)
+
+
+22:21:54.980 [pool-2-thread-1] ERROR com.intuit.karate - classpath:examples/pets/pets.feature:55
+Then satus 200
+no step-definition method match found for: satus 200
+classpath:examples/pets/pets.feature:55
+22:21:55.263 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<fail>> feature 1 of 2 (1 remaining) classpath:examples/pets/pets.feature
+22:21:55.297 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<fail>> feature 2 of 2 (0 remaining) classpath:examples/users/users.feature
+22:24:31.924 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+22:24:31.928 [main] INFO  com.intuit.karate.Suite - backed up existing 'target/karate-reports' dir to: target/karate-reports_1756002271927
+22:24:31.930 [main] DEBUG com.intuit.karate.Suite - waiting for 2 features to complete
+22:24:32.407 [pool-2-thread-1] INFO  com.intuit.karate - karate.env system property was: null 
+22:24:32.407 [pool-2-thread-3] INFO  com.intuit.karate - karate.env system property was: null 
+22:24:32.407 [pool-2-thread-2] INFO  com.intuit.karate - karate.env system property was: null 
+22:24:32.530 [pool-2-thread-2] DEBUG com.intuit.karate - request:
+1 > GET https://reqres.in/api/users%3Fpage=2
+1 > x-api-key: test_beginer
+1 > Host: reqres.in
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+1 > Accept-Encoding: gzip,deflate
+
+
+22:24:32.530 [pool-2-thread-3] DEBUG com.intuit.karate - request:
+1 > POST https://reqres.in/api/users/2
+1 > x-api-key: test_beginer
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 29
+1 > Host: reqres.in
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"name":"Testson","job":"QA"}
+
+22:24:32.530 [pool-2-thread-1] DEBUG com.intuit.karate - request:
+1 > POST https://petstore.swagger.io/v2/pet
+1 > api_key: test_beginer
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 164
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"id":0,"category":{"id":0,"name":"DogBery"},"name":"doggie cool","photoUrls":["https:\/\/prnt.sc\/02W52K6hu5eR"],"tags":[{"id":0,"name":"string"}],"status":"sold"}
+
+22:24:33.908 [pool-2-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 1376
+1 < 200
+1 < Date: Sun, 24 Aug 2025 02:24:33 GMT
+1 < Content-Type: application/json
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+{"id":9223372016900011727,"category":{"id":0,"name":"DogBery"},"name":"doggie cool","photoUrls":["https://prnt.sc/02W52K6hu5eR"],"tags":[{"id":0,"name":"string"}],"status":"sold"}
+
+22:24:33.919 [pool-2-thread-1] INFO  com.intuit.karate - [print] My new pet is:  9223372016900011727 
+22:24:33.925 [pool-2-thread-1] DEBUG com.intuit.karate - request:
+2 > GET https://petstore.swagger.io/v2/pet/9223372016900011727
+2 > Host: petstore.swagger.io
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+2 > Accept-Encoding: gzip,deflate
+
+
+22:24:34.048 [pool-2-thread-3] DEBUG com.intuit.karate - response time in milliseconds: 1518
+1 < 403
+1 < Date: Sun, 24 Aug 2025 02:24:34 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 39
+1 < Connection: keep-alive
+1 < CF-RAY: 973f64e38cdcbae4-ATL
+1 < Access-Control-Allow-Origin: *
+1 < Etag: W/"27-QuxV59rasoI0LVG+0eVsVVaP9UU"
+1 < Nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+1 < Referrer-Policy: strict-origin-when-cross-origin
+1 < Report-To: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=5YGZ93N4fgXoufz4Zqdg3rrK4sSMjOcwHTVWSsUDV%2BI%3D\u0026sid=c4c9725f-1ab0-44d8-820f-430df2718e11\u0026ts=1756002274"}],"max_age":3600}
+1 < Reporting-Endpoints: heroku-nel="https://nel.heroku.com/reports?s=5YGZ93N4fgXoufz4Zqdg3rrK4sSMjOcwHTVWSsUDV%2BI%3D&sid=c4c9725f-1ab0-44d8-820f-430df2718e11&ts=1756002274"
+1 < Via: 1.1 heroku-router
+1 < X-Content-Type-Options: nosniff
+1 < X-Frame-Options: DENY
+1 < X-Request-Id: f3d92a9d-6a27-da31-3bd1-d3e859597a9a
+1 < X-Xss-Protection: 1; mode=block
+1 < cf-cache-status: DYNAMIC
+1 < Server: cloudflare
+1 < server-timing: cfL4;desc="?proto=TCP&rtt=37234&min_rtt=35401&rtt_var=10338&sent=6&recv=9&lost=0&retrans=0&sent_bytes=3103&recv_bytes=867&delivery_rate=99457&cwnd=101&unsent_bytes=0&cid=ce46ac2f44368557&ts=299&x=0"
+{"error":"Invalid or inactive API key"}
+
+22:24:34.051 [pool-2-thread-2] DEBUG com.intuit.karate - response time in milliseconds: 1521
+1 < 403
+1 < Date: Sun, 24 Aug 2025 02:24:34 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 39
+1 < Connection: keep-alive
+1 < CF-RAY: 973f64e38bfebfa1-ATL
+1 < Access-Control-Allow-Origin: *
+1 < Etag: W/"27-QuxV59rasoI0LVG+0eVsVVaP9UU"
+1 < Nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+1 < Referrer-Policy: strict-origin-when-cross-origin
+1 < Report-To: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=5YGZ93N4fgXoufz4Zqdg3rrK4sSMjOcwHTVWSsUDV%2BI%3D\u0026sid=c4c9725f-1ab0-44d8-820f-430df2718e11\u0026ts=1756002274"}],"max_age":3600}
+1 < Reporting-Endpoints: heroku-nel="https://nel.heroku.com/reports?s=5YGZ93N4fgXoufz4Zqdg3rrK4sSMjOcwHTVWSsUDV%2BI%3D&sid=c4c9725f-1ab0-44d8-820f-430df2718e11&ts=1756002274"
+1 < Via: 1.1 heroku-router
+1 < X-Content-Type-Options: nosniff
+1 < X-Frame-Options: DENY
+1 < X-Request-Id: b8f100fb-42fe-7cbd-9d94-ffcd653550a3
+1 < X-Xss-Protection: 1; mode=block
+1 < cf-cache-status: BYPASS
+1 < Vary: Accept-Encoding
+1 < Server: cloudflare
+1 < server-timing: cfL4;desc="?proto=TCP&rtt=35497&min_rtt=35009&rtt_var=8173&sent=6&recv=9&lost=0&retrans=0&sent_bytes=3103&recv_bytes=777&delivery_rate=113198&cwnd=33&unsent_bytes=0&cid=c95059b4e7b3b1d4&ts=302&x=0"
+{"error":"Invalid or inactive API key"}
+
+22:24:34.054 [pool-2-thread-2] ERROR com.intuit.karate - classpath:examples/users/users.feature:11
+Then status 200
+status code was: 403, expected: 200, response time in milliseconds: 1521, url: https://reqres.in/api/users%3Fpage=2, response: 
+{"error":"Invalid or inactive API key"}
+classpath:examples/users/users.feature:11
+22:24:34.054 [pool-2-thread-3] ERROR com.intuit.karate - classpath:examples/users/users.feature:25
+Then status 201
+status code was: 403, expected: 201, response time in milliseconds: 1518, url: https://reqres.in/api/users/2, response: 
+{"error":"Invalid or inactive API key"}
+classpath:examples/users/users.feature:25
+22:24:34.092 [pool-2-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 167
+2 < 404
+2 < Date: Sun, 24 Aug 2025 02:24:34 GMT
+2 < Content-Type: application/json
+2 < Transfer-Encoding: chunked
+2 < Connection: keep-alive
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+2 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+2 < Server: Jetty(9.2.9.v20150224)
+{"code":1,"type":"error","message":"Pet not found"}
+
+22:24:34.093 [pool-2-thread-1] ERROR com.intuit.karate - classpath:examples/pets/pets.feature:40
+Then status 200
+status code was: 404, expected: 200, response time in milliseconds: 167, url: https://petstore.swagger.io/v2/pet/9223372016900011727, response: 
+{"code":1,"type":"error","message":"Pet not found"}
+classpath:examples/pets/pets.feature:40
+22:24:34.367 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<fail>> feature 1 of 2 (1 remaining) classpath:examples/pets/pets.feature
+22:24:34.399 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<fail>> feature 2 of 2 (0 remaining) classpath:examples/users/users.feature
+22:25:21.515 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+22:25:21.519 [main] INFO  com.intuit.karate.Suite - backed up existing 'target/karate-reports' dir to: target/karate-reports_1756002321518
+22:25:21.520 [main] DEBUG com.intuit.karate.Suite - waiting for 2 features to complete
+22:25:22.018 [pool-2-thread-2] INFO  com.intuit.karate - karate.env system property was: null 
+22:25:22.018 [pool-2-thread-3] INFO  com.intuit.karate - karate.env system property was: null 
+22:25:22.018 [pool-2-thread-1] INFO  com.intuit.karate - karate.env system property was: null 
+22:25:22.137 [pool-2-thread-2] DEBUG com.intuit.karate - request:
+1 > GET https://reqres.in/api/users%3Fpage=2
+1 > Host: reqres.in
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+1 > Accept-Encoding: gzip,deflate
+
+
+22:25:22.137 [pool-2-thread-3] DEBUG com.intuit.karate - request:
+1 > POST https://reqres.in/api/users/2
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 29
+1 > Host: reqres.in
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"name":"Testson","job":"QA"}
+
+22:25:22.137 [pool-2-thread-1] DEBUG com.intuit.karate - request:
+1 > POST https://petstore.swagger.io/v2/pet
+1 > api_key: test_beginer
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 164
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"id":0,"category":{"id":0,"name":"DogBery"},"name":"doggie cool","photoUrls":["https:\/\/prnt.sc\/02W52K6hu5eR"],"tags":[{"id":0,"name":"string"}],"status":"sold"}
+
+22:25:22.469 [pool-2-thread-2] DEBUG com.intuit.karate - response time in milliseconds: 330
+1 < 401
+1 < Date: Sun, 24 Aug 2025 02:25:22 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 27
+1 < Connection: keep-alive
+1 < CF-RAY: 973f6612cd897bc9-ATL
+1 < Access-Control-Allow-Origin: *
+1 < Etag: W/"1b-FQ1mIOMgD7jlZN53VsiSdXzsYTY"
+1 < Nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+1 < Ratelimit-Limit: 100
+1 < Ratelimit-Policy: 100;w=60
+1 < Ratelimit-Remaining: 99
+1 < Ratelimit-Reset: 60
+1 < Referrer-Policy: strict-origin-when-cross-origin
+1 < Report-To: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=0fGNi8qeVV%2FoKD8ROBt8cdX%2FaUv8%2BDfRksVrPyO%2BdhM%3D\u0026sid=c4c9725f-1ab0-44d8-820f-430df2718e11\u0026ts=1756002322"}],"max_age":3600}
+1 < Reporting-Endpoints: heroku-nel="https://nel.heroku.com/reports?s=0fGNi8qeVV%2FoKD8ROBt8cdX%2FaUv8%2BDfRksVrPyO%2BdhM%3D&sid=c4c9725f-1ab0-44d8-820f-430df2718e11&ts=1756002322"
+1 < Via: 1.1 heroku-router
+1 < X-Content-Type-Options: nosniff
+1 < X-Frame-Options: DENY
+1 < X-Request-Id: 6f66ffe2-1513-e4f1-ff64-84b8a07fd595
+1 < X-Xss-Protection: 1; mode=block
+1 < cf-cache-status: BYPASS
+1 < Vary: Accept-Encoding
+1 < Server: cloudflare
+1 < server-timing: cfL4;desc="?proto=TCP&rtt=34558&min_rtt=34185&rtt_var=7533&sent=6&recv=9&lost=0&retrans=0&sent_bytes=3103&recv_bytes=752&delivery_rate=118389&cwnd=249&unsent_bytes=0&cid=f446e71652ccb2bd&ts=187&x=0"
+{"error":"Missing API key"}
+
+22:25:22.480 [pool-2-thread-2] ERROR com.intuit.karate - classpath:examples/users/users.feature:10
+Then status 200
+status code was: 401, expected: 200, response time in milliseconds: 330, url: https://reqres.in/api/users%3Fpage=2, response: 
+{"error":"Missing API key"}
+classpath:examples/users/users.feature:10
+22:25:22.543 [pool-2-thread-3] DEBUG com.intuit.karate - response time in milliseconds: 406
+1 < 401
+1 < Date: Sun, 24 Aug 2025 02:25:22 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 27
+1 < Connection: keep-alive
+1 < CF-RAY: 973f6612cf0298d4-ATL
+1 < Access-Control-Allow-Origin: *
+1 < Etag: W/"1b-FQ1mIOMgD7jlZN53VsiSdXzsYTY"
+1 < Nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+1 < Ratelimit-Limit: 100
+1 < Ratelimit-Policy: 100;w=60
+1 < Ratelimit-Remaining: 98
+1 < Ratelimit-Reset: 60
+1 < Referrer-Policy: strict-origin-when-cross-origin
+1 < Report-To: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=0fGNi8qeVV%2FoKD8ROBt8cdX%2FaUv8%2BDfRksVrPyO%2BdhM%3D\u0026sid=c4c9725f-1ab0-44d8-820f-430df2718e11\u0026ts=1756002322"}],"max_age":3600}
+1 < Reporting-Endpoints: heroku-nel="https://nel.heroku.com/reports?s=0fGNi8qeVV%2FoKD8ROBt8cdX%2FaUv8%2BDfRksVrPyO%2BdhM%3D&sid=c4c9725f-1ab0-44d8-820f-430df2718e11&ts=1756002322"
+1 < Via: 1.1 heroku-router
+1 < X-Content-Type-Options: nosniff
+1 < X-Frame-Options: DENY
+1 < X-Request-Id: 5b0ee8e2-2d34-896d-6e4f-8bbf6d12901d
+1 < X-Xss-Protection: 1; mode=block
+1 < cf-cache-status: DYNAMIC
+1 < Server: cloudflare
+1 < server-timing: cfL4;desc="?proto=TCP&rtt=34622&min_rtt=34482&rtt_var=13212&sent=6&recv=7&lost=0&retrans=0&sent_bytes=3103&recv_bytes=842&delivery_rate=116943&cwnd=237&unsent_bytes=0&cid=7ff91460b14dd025&ts=270&x=0"
+{"error":"Missing API key"}
+
+22:25:22.544 [pool-2-thread-3] ERROR com.intuit.karate - classpath:examples/users/users.feature:24
+Then status 201
+status code was: 401, expected: 201, response time in milliseconds: 406, url: https://reqres.in/api/users/2, response: 
+{"error":"Missing API key"}
+classpath:examples/users/users.feature:24
+22:25:23.444 [pool-2-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 1306
+1 < 200
+1 < Date: Sun, 24 Aug 2025 02:25:23 GMT
+1 < Content-Type: application/json
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+{"id":9222968140497181222,"category":{"id":0,"name":"DogBery"},"name":"doggie cool","photoUrls":["https://prnt.sc/02W52K6hu5eR"],"tags":[{"id":0,"name":"string"}],"status":"sold"}
+
+22:25:23.452 [pool-2-thread-1] INFO  com.intuit.karate - [print] My new pet is:  9222968140497181222 
+22:25:23.462 [pool-2-thread-1] DEBUG com.intuit.karate - request:
+2 > GET https://petstore.swagger.io/v2/pet/9222968140497181222
+2 > Host: petstore.swagger.io
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+2 > Accept-Encoding: gzip,deflate
+
+
+22:25:23.644 [pool-2-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 182
+2 < 404
+2 < Date: Sun, 24 Aug 2025 02:25:23 GMT
+2 < Content-Type: application/json
+2 < Transfer-Encoding: chunked
+2 < Connection: keep-alive
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+2 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+2 < Server: Jetty(9.2.9.v20150224)
+{"code":1,"type":"error","message":"Pet not found"}
+
+22:25:23.645 [pool-2-thread-1] ERROR com.intuit.karate - classpath:examples/pets/pets.feature:40
+Then status 200
+status code was: 404, expected: 200, response time in milliseconds: 182, url: https://petstore.swagger.io/v2/pet/9222968140497181222, response: 
+{"code":1,"type":"error","message":"Pet not found"}
+classpath:examples/pets/pets.feature:40
+22:25:23.947 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<fail>> feature 1 of 2 (1 remaining) classpath:examples/pets/pets.feature
+22:25:23.987 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<fail>> feature 2 of 2 (0 remaining) classpath:examples/users/users.feature
+22:29:36.422 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+22:29:36.425 [main] INFO  com.intuit.karate.Suite - backed up existing 'target/karate-reports' dir to: target/karate-reports_1756002576424
+22:29:36.427 [main] DEBUG com.intuit.karate.Suite - waiting for 2 features to complete
+22:29:36.912 [pool-2-thread-1] INFO  com.intuit.karate - karate.env system property was: null 
+22:29:36.912 [pool-2-thread-2] INFO  com.intuit.karate - karate.env system property was: null 
+22:29:36.912 [pool-2-thread-3] INFO  com.intuit.karate - karate.env system property was: null 
+22:29:37.039 [pool-2-thread-2] DEBUG com.intuit.karate - request:
+1 > GET https://reqres.in/api/users%3Fpage=2
+1 > x-api-key: reqres-free-v1
+1 > Host: reqres.in
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+1 > Accept-Encoding: gzip,deflate
+
+
+22:29:37.039 [pool-2-thread-1] DEBUG com.intuit.karate - request:
+1 > POST https://petstore.swagger.io/v2/pet
+1 > api_key: test_beginer
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 164
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"id":0,"category":{"id":0,"name":"DogBery"},"name":"doggie cool","photoUrls":["https:\/\/prnt.sc\/02W52K6hu5eR"],"tags":[{"id":0,"name":"string"}],"status":"sold"}
+
+22:29:37.039 [pool-2-thread-3] DEBUG com.intuit.karate - request:
+1 > POST https://reqres.in/api/users/2
+1 > x-api-key: reqres-free-v1
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 29
+1 > Host: reqres.in
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"name":"Testson","job":"QA"}
+
+22:29:38.391 [pool-2-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 1349
+1 < 200
+1 < Date: Sun, 24 Aug 2025 02:29:38 GMT
+1 < Content-Type: application/json
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+{"id":9223372016900011765,"category":{"id":0,"name":"DogBery"},"name":"doggie cool","photoUrls":["https://prnt.sc/02W52K6hu5eR"],"tags":[{"id":0,"name":"string"}],"status":"sold"}
+
+22:29:38.402 [pool-2-thread-1] INFO  com.intuit.karate - [print] My new pet is:  9223372016900011765 
+22:29:38.408 [pool-2-thread-1] DEBUG com.intuit.karate - request:
+2 > GET https://petstore.swagger.io/v2/pet/9223372016900011765
+2 > Host: petstore.swagger.io
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+2 > Accept-Encoding: gzip,deflate
+
+
+22:29:38.521 [pool-2-thread-2] DEBUG com.intuit.karate - response time in milliseconds: 1481
+1 < 200
+1 < Date: Sun, 24 Aug 2025 02:29:38 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Etag: W/"2fb-zJ/iiAzm4zf7SruyfEtNo0xEDoY"
+1 < Nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+1 < Ratelimit-Limit: 100
+1 < Ratelimit-Policy: 100;w=60
+1 < Ratelimit-Remaining: 98
+1 < Ratelimit-Reset: 60
+1 < Referrer-Policy: strict-origin-when-cross-origin
+1 < Report-To: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=Sas8J79oEgI%2BJFUG4i2tIMA8lZ9QktIkk%2FfuVorF9iw%3D\u0026sid=c4c9725f-1ab0-44d8-820f-430df2718e11\u0026ts=1756002578"}],"max_age":3600}
+1 < Reporting-Endpoints: heroku-nel="https://nel.heroku.com/reports?s=Sas8J79oEgI%2BJFUG4i2tIMA8lZ9QktIkk%2FfuVorF9iw%3D&sid=c4c9725f-1ab0-44d8-820f-430df2718e11&ts=1756002578"
+1 < Via: 1.1 heroku-router
+1 < X-Content-Type-Options: nosniff
+1 < X-Frame-Options: DENY
+1 < X-Request-Id: 0a30850f-26df-b811-785d-f3d645509566
+1 < X-Xss-Protection: 1; mode=block
+1 < Cache-Control: max-age=14400
+1 < cf-cache-status: MISS
+1 < Vary: Accept-Encoding
+1 < Server: cloudflare
+1 < CF-RAY: 973f6c52a93e454c-ATL
+1 < server-timing: cfL4;desc="?proto=TCP&rtt=36438&min_rtt=35483&rtt_var=8921&sent=6&recv=9&lost=0&retrans=0&sent_bytes=3103&recv_bytes=779&delivery_rate=108485&cwnd=99&unsent_bytes=0&cid=dc746720d37a4b3c&ts=273&x=0"
+{"page":1,"per_page":6,"total":12,"total_pages":2,"data":[{"id":1,"name":"cerulean","year":2000,"color":"#98B2D1","pantone_value":"15-4020"},{"id":2,"name":"fuchsia rose","year":2001,"color":"#C74375","pantone_value":"17-2031"},{"id":3,"name":"true red","year":2002,"color":"#BF1932","pantone_value":"19-1664"},{"id":4,"name":"aqua sky","year":2003,"color":"#7BC4C4","pantone_value":"14-4811"},{"id":5,"name":"tigerlily","year":2004,"color":"#E2583E","pantone_value":"17-1456"},{"id":6,"name":"blue turquoise","year":2005,"color":"#53B0AE","pantone_value":"15-5217"}],"support":{"url":"https://contentcaddy.io?utm_source=reqres&utm_medium=json&utm_campaign=referral","text":"Tired of writing endless social media content? Let Content Caddy generate it for you."}}
+
+22:29:38.523 [pool-2-thread-3] DEBUG com.intuit.karate - response time in milliseconds: 1482
+1 < 201
+1 < Date: Sun, 24 Aug 2025 02:29:38 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 79
+1 < Connection: keep-alive
+1 < CF-RAY: 973f6c52ab606767-ATL
+1 < Access-Control-Allow-Origin: *
+1 < Etag: W/"4f-JC3pCf6aWhZu/vFClqNpUC9e4ig"
+1 < Nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+1 < Ratelimit-Limit: 100
+1 < Ratelimit-Policy: 100;w=60
+1 < Ratelimit-Remaining: 96
+1 < Ratelimit-Reset: 60
+1 < Referrer-Policy: strict-origin-when-cross-origin
+1 < Report-To: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=Sas8J79oEgI%2BJFUG4i2tIMA8lZ9QktIkk%2FfuVorF9iw%3D\u0026sid=c4c9725f-1ab0-44d8-820f-430df2718e11\u0026ts=1756002578"}],"max_age":3600}
+1 < Reporting-Endpoints: heroku-nel="https://nel.heroku.com/reports?s=Sas8J79oEgI%2BJFUG4i2tIMA8lZ9QktIkk%2FfuVorF9iw%3D&sid=c4c9725f-1ab0-44d8-820f-430df2718e11&ts=1756002578"
+1 < Via: 1.1 heroku-router
+1 < X-Content-Type-Options: nosniff
+1 < X-Frame-Options: DENY
+1 < X-Request-Id: b15e8045-6b0b-d0bc-157d-2263870e421b
+1 < X-Xss-Protection: 1; mode=block
+1 < cf-cache-status: DYNAMIC
+1 < Server: cloudflare
+1 < server-timing: cfL4;desc="?proto=TCP&rtt=37258&min_rtt=36484&rtt_var=9045&sent=6&recv=9&lost=0&retrans=0&sent_bytes=3102&recv_bytes=869&delivery_rate=102342&cwnd=253&unsent_bytes=0&cid=04f066fbd2926cc1&ts=275&x=0"
+{"name":"Testson","job":"QA","id":"167","createdAt":"2025-08-24T02:29:38.501Z"}
+
+22:29:38.590 [pool-2-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 182
+2 < 404
+2 < Date: Sun, 24 Aug 2025 02:29:38 GMT
+2 < Content-Type: application/json
+2 < Transfer-Encoding: chunked
+2 < Connection: keep-alive
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+2 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+2 < Server: Jetty(9.2.9.v20150224)
+{"code":1,"type":"error","message":"Pet not found"}
+
+22:29:38.596 [pool-2-thread-1] ERROR com.intuit.karate - classpath:examples/pets/pets.feature:40
+Then status 200
+status code was: 404, expected: 200, response time in milliseconds: 182, url: https://petstore.swagger.io/v2/pet/9223372016900011765, response: 
+{"code":1,"type":"error","message":"Pet not found"}
+classpath:examples/pets/pets.feature:40
+22:29:38.900 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<fail>> feature 1 of 2 (1 remaining) classpath:examples/pets/pets.feature
+22:29:38.935 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<pass>> feature 2 of 2 (0 remaining) classpath:examples/users/users.feature
+22:31:23.157 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+22:31:23.161 [main] INFO  com.intuit.karate.Suite - backed up existing 'target/karate-reports' dir to: target/karate-reports_1756002683160
+22:31:23.162 [main] DEBUG com.intuit.karate.Suite - waiting for 2 features to complete
+22:31:23.653 [pool-2-thread-3] INFO  com.intuit.karate - karate.env system property was: null 
+22:31:23.653 [pool-2-thread-2] INFO  com.intuit.karate - karate.env system property was: null 
+22:31:23.653 [pool-2-thread-1] INFO  com.intuit.karate - karate.env system property was: null 
+22:31:23.776 [pool-2-thread-2] DEBUG com.intuit.karate - request:
+1 > GET https://reqres.in/api/users%3Fpage=2
+1 > x-api-key: reqres-free-v1
+1 > Host: reqres.in
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+1 > Accept-Encoding: gzip,deflate
+
+
+22:31:23.776 [pool-2-thread-3] DEBUG com.intuit.karate - request:
+1 > POST https://reqres.in/api/users/2
+1 > x-api-key: reqres-free-v1
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 29
+1 > Host: reqres.in
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"name":"Testson","job":"QA"}
+
+22:31:23.776 [pool-2-thread-1] DEBUG com.intuit.karate - request:
+1 > POST https://petstore.swagger.io/v2/pet
+1 > api_key: test_beginer
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 172
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"id":0,"category":{"id":0,"name":"DogBeryAwesome!"},"name":"doggie cool","photoUrls":["https:\/\/prnt.sc\/02W52K6hu5eR"],"tags":[{"id":0,"name":"string"}],"status":"sold"}
+
+22:31:25.102 [pool-2-thread-2] DEBUG com.intuit.karate - response time in milliseconds: 1324
+1 < 200
+1 < Date: Sun, 24 Aug 2025 02:31:25 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Etag: W/"2fb-zJ/iiAzm4zf7SruyfEtNo0xEDoY"
+1 < Nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+1 < Ratelimit-Limit: 100
+1 < Ratelimit-Policy: 100;w=60
+1 < Ratelimit-Remaining: 98
+1 < Ratelimit-Reset: 60
+1 < Referrer-Policy: strict-origin-when-cross-origin
+1 < Report-To: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=Sas8J79oEgI%2BJFUG4i2tIMA8lZ9QktIkk%2FfuVorF9iw%3D\u0026sid=c4c9725f-1ab0-44d8-820f-430df2718e11\u0026ts=1756002578"}],"max_age":3600}
+1 < Reporting-Endpoints: heroku-nel="https://nel.heroku.com/reports?s=Sas8J79oEgI%2BJFUG4i2tIMA8lZ9QktIkk%2FfuVorF9iw%3D&sid=c4c9725f-1ab0-44d8-820f-430df2718e11&ts=1756002578"
+1 < Via: 1.1 heroku-router
+1 < X-Content-Type-Options: nosniff
+1 < X-Frame-Options: DENY
+1 < X-Request-Id: 0a30850f-26df-b811-785d-f3d645509566
+1 < X-Xss-Protection: 1; mode=block
+1 < Age: 106
+1 < Cache-Control: max-age=14400
+1 < cf-cache-status: HIT
+1 < Vary: Accept-Encoding
+1 < Server: cloudflare
+1 < CF-RAY: 973f6eedcfa0bfc0-ATL
+1 < server-timing: cfL4;desc="?proto=TCP&rtt=35788&min_rtt=35212&rtt_var=10418&sent=5&recv=8&lost=0&retrans=0&sent_bytes=3103&recv_bytes=779&delivery_rate=118228&cwnd=33&unsent_bytes=0&cid=0929741066c02649&ts=100&x=0"
+{"page":1,"per_page":6,"total":12,"total_pages":2,"data":[{"id":1,"name":"cerulean","year":2000,"color":"#98B2D1","pantone_value":"15-4020"},{"id":2,"name":"fuchsia rose","year":2001,"color":"#C74375","pantone_value":"17-2031"},{"id":3,"name":"true red","year":2002,"color":"#BF1932","pantone_value":"19-1664"},{"id":4,"name":"aqua sky","year":2003,"color":"#7BC4C4","pantone_value":"14-4811"},{"id":5,"name":"tigerlily","year":2004,"color":"#E2583E","pantone_value":"17-1456"},{"id":6,"name":"blue turquoise","year":2005,"color":"#53B0AE","pantone_value":"15-5217"}],"support":{"url":"https://contentcaddy.io?utm_source=reqres&utm_medium=json&utm_campaign=referral","text":"Tired of writing endless social media content? Let Content Caddy generate it for you."}}
+
+22:31:25.134 [pool-2-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 1358
+1 < 200
+1 < Date: Sun, 24 Aug 2025 02:31:25 GMT
+1 < Content-Type: application/json
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+{"id":9222968140497181265,"category":{"id":0,"name":"DogBeryAwesome!"},"name":"doggie cool","photoUrls":["https://prnt.sc/02W52K6hu5eR"],"tags":[{"id":0,"name":"string"}],"status":"sold"}
+
+22:31:25.138 [pool-2-thread-1] INFO  com.intuit.karate - [print] My new pet is:  9222968140497181265 
+22:31:25.146 [pool-2-thread-1] DEBUG com.intuit.karate - request:
+2 > GET https://petstore.swagger.io/v2/pet/9222968140497181265
+2 > Host: petstore.swagger.io
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+2 > Accept-Encoding: gzip,deflate
+
+
+22:31:25.266 [pool-2-thread-3] DEBUG com.intuit.karate - response time in milliseconds: 1490
+1 < 201
+1 < Date: Sun, 24 Aug 2025 02:31:25 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 79
+1 < Connection: keep-alive
+1 < CF-RAY: 973f6eedc87a1d72-ATL
+1 < Access-Control-Allow-Origin: *
+1 < Etag: W/"4f-iJK2vHoH/lABwFApKmpPtS5L63s"
+1 < Nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+1 < Ratelimit-Limit: 100
+1 < Ratelimit-Policy: 100;w=60
+1 < Ratelimit-Remaining: 98
+1 < Ratelimit-Reset: 60
+1 < Referrer-Policy: strict-origin-when-cross-origin
+1 < Report-To: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=G6XpEJUNyynxDzq2rHyaA1lMwPkrFPZ3YRUI06vmXLo%3D\u0026sid=c4c9725f-1ab0-44d8-820f-430df2718e11\u0026ts=1756002685"}],"max_age":3600}
+1 < Reporting-Endpoints: heroku-nel="https://nel.heroku.com/reports?s=G6XpEJUNyynxDzq2rHyaA1lMwPkrFPZ3YRUI06vmXLo%3D&sid=c4c9725f-1ab0-44d8-820f-430df2718e11&ts=1756002685"
+1 < Via: 1.1 heroku-router
+1 < X-Content-Type-Options: nosniff
+1 < X-Frame-Options: DENY
+1 < X-Request-Id: 279cca02-1196-a77a-68c6-365ed875fff8
+1 < X-Xss-Protection: 1; mode=block
+1 < cf-cache-status: DYNAMIC
+1 < Server: cloudflare
+1 < server-timing: cfL4;desc="?proto=TCP&rtt=35382&min_rtt=34978&rtt_var=13405&sent=6&recv=7&lost=0&retrans=0&sent_bytes=3102&recv_bytes=869&delivery_rate=119046&cwnd=84&unsent_bytes=0&cid=212ad140c7d396eb&ts=269&x=0"
+{"name":"Testson","job":"QA","id":"457","createdAt":"2025-08-24T02:31:25.244Z"}
+
+22:31:25.314 [pool-2-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 167
+2 < 200
+2 < Date: Sun, 24 Aug 2025 02:31:25 GMT
+2 < Content-Type: application/json
+2 < Transfer-Encoding: chunked
+2 < Connection: keep-alive
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+2 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+2 < Server: Jetty(9.2.9.v20150224)
+{"id":9222968140497181265,"category":{"id":0,"name":"DogBeryAwesome!"},"name":"doggie cool","photoUrls":["https://prnt.sc/02W52K6hu5eR"],"tags":[{"id":0,"name":"string"}],"status":"sold"}
+
+22:31:25.323 [pool-2-thread-1] DEBUG com.intuit.karate - request:
+3 > PUT https://petstore.swagger.io/v2/pet
+3 > Content-Type: application/json; charset=UTF-8
+3 > Content-Length: 193
+3 > Host: petstore.swagger.io
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+3 > Accept-Encoding: gzip,deflate
+{"id":9222968140497181265,"category":{"id":0,"name":"DogBeryAwesome!"},"name":"doggie cool","photoUrls":["https:\/\/prnt.sc\/02W52K6hu5eR"],"tags":[{"id":0,"name":"string"}],"status":"pending"}
+
+22:31:25.502 [pool-2-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 179
+3 < 200
+3 < Date: Sun, 24 Aug 2025 02:31:25 GMT
+3 < Content-Type: application/json
+3 < Transfer-Encoding: chunked
+3 < Connection: keep-alive
+3 < Access-Control-Allow-Origin: *
+3 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+3 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+3 < Server: Jetty(9.2.9.v20150224)
+{"id":9222968140497181265,"category":{"id":0,"name":"DogBeryAwesome!"},"name":"doggie cool","photoUrls":["https://prnt.sc/02W52K6hu5eR"],"tags":[{"id":0,"name":"string"}],"status":"pending"}
+
+22:31:25.504 [pool-2-thread-1] INFO  com.intuit.karate - [print] {
+  "id": 9222968140497181265,
+  "category": {
+    "id": 0,
+    "name": "DogBeryAwesome!"
+  },
+  "name": "doggie cool",
+  "photoUrls": [
+    "https://prnt.sc/02W52K6hu5eR"
+  ],
+  "tags": [
+    {
+      "id": 0,
+      "name": "string"
+    }
+  ],
+  "status": "pending"
+}
+ 
+22:31:25.505 [pool-2-thread-1] DEBUG com.intuit.karate - request:
+4 > DELETE https://petstore.swagger.io/v2/pet/9222968140497181265
+4 > Host: petstore.swagger.io
+4 > Connection: Keep-Alive
+4 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+4 > Accept-Encoding: gzip,deflate
+
+
+22:31:25.670 [pool-2-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 165
+4 < 404
+4 < Date: Sun, 24 Aug 2025 02:31:25 GMT
+4 < Content-Length: 0
+4 < Connection: keep-alive
+4 < Access-Control-Allow-Origin: *
+4 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+4 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+4 < Server: Jetty(9.2.9.v20150224)
+
+
+22:31:25.673 [pool-2-thread-1] ERROR com.intuit.karate - classpath:examples/pets/pets.feature:55
+Then satus 200
+no step-definition method match found for: satus 200
+classpath:examples/pets/pets.feature:55
+22:31:26.007 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<fail>> feature 1 of 2 (1 remaining) classpath:examples/pets/pets.feature
+22:31:26.039 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<pass>> feature 2 of 2 (0 remaining) classpath:examples/users/users.feature
+22:32:39.491 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+22:32:39.495 [main] INFO  com.intuit.karate.Suite - backed up existing 'target/karate-reports' dir to: target/karate-reports_1756002759494
+22:32:39.497 [main] DEBUG com.intuit.karate.Suite - waiting for 2 features to complete
+22:32:39.983 [pool-2-thread-1] INFO  com.intuit.karate - karate.env system property was: null 
+22:32:39.983 [pool-2-thread-2] INFO  com.intuit.karate - karate.env system property was: null 
+22:32:39.983 [pool-2-thread-3] INFO  com.intuit.karate - karate.env system property was: null 
+22:32:40.107 [pool-2-thread-2] DEBUG com.intuit.karate - request:
+1 > GET https://reqres.in/api/users%3Fpage=2
+1 > x-api-key: reqres-free-v1
+1 > Host: reqres.in
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+1 > Accept-Encoding: gzip,deflate
+
+
+22:32:40.107 [pool-2-thread-3] DEBUG com.intuit.karate - request:
+1 > POST https://reqres.in/api/users/2
+1 > x-api-key: reqres-free-v1
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 29
+1 > Host: reqres.in
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"name":"Testson","job":"QA"}
+
+22:32:40.107 [pool-2-thread-1] DEBUG com.intuit.karate - request:
+1 > POST https://petstore.swagger.io/v2/pet
+1 > api_key: test_beginer
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 171
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"id":0,"category":{"id":0,"name":"DogBeryAwesome"},"name":"doggie cool","photoUrls":["https:\/\/prnt.sc\/02W52K6hu5eR"],"tags":[{"id":0,"name":"string"}],"status":"sold"}
+
+22:32:41.400 [pool-2-thread-2] DEBUG com.intuit.karate - response time in milliseconds: 1291
+1 < 200
+1 < Date: Sun, 24 Aug 2025 02:32:41 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Etag: W/"2fb-zJ/iiAzm4zf7SruyfEtNo0xEDoY"
+1 < Nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+1 < Ratelimit-Limit: 100
+1 < Ratelimit-Policy: 100;w=60
+1 < Ratelimit-Remaining: 98
+1 < Ratelimit-Reset: 60
+1 < Referrer-Policy: strict-origin-when-cross-origin
+1 < Report-To: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=Sas8J79oEgI%2BJFUG4i2tIMA8lZ9QktIkk%2FfuVorF9iw%3D\u0026sid=c4c9725f-1ab0-44d8-820f-430df2718e11\u0026ts=1756002578"}],"max_age":3600}
+1 < Reporting-Endpoints: heroku-nel="https://nel.heroku.com/reports?s=Sas8J79oEgI%2BJFUG4i2tIMA8lZ9QktIkk%2FfuVorF9iw%3D&sid=c4c9725f-1ab0-44d8-820f-430df2718e11&ts=1756002578"
+1 < Via: 1.1 heroku-router
+1 < X-Content-Type-Options: nosniff
+1 < X-Frame-Options: DENY
+1 < X-Request-Id: 0a30850f-26df-b811-785d-f3d645509566
+1 < X-Xss-Protection: 1; mode=block
+1 < Age: 182
+1 < Cache-Control: max-age=14400
+1 < cf-cache-status: HIT
+1 < Vary: Accept-Encoding
+1 < Server: cloudflare
+1 < CF-RAY: 973f70caacb31d72-ATL
+1 < server-timing: cfL4;desc="?proto=TCP&rtt=36618&min_rtt=35501&rtt_var=9429&sent=5&recv=9&lost=0&retrans=0&sent_bytes=3102&recv_bytes=779&delivery_rate=101551&cwnd=84&unsent_bytes=0&cid=cd4071f0576e8ffc&ts=91&x=0"
+{"page":1,"per_page":6,"total":12,"total_pages":2,"data":[{"id":1,"name":"cerulean","year":2000,"color":"#98B2D1","pantone_value":"15-4020"},{"id":2,"name":"fuchsia rose","year":2001,"color":"#C74375","pantone_value":"17-2031"},{"id":3,"name":"true red","year":2002,"color":"#BF1932","pantone_value":"19-1664"},{"id":4,"name":"aqua sky","year":2003,"color":"#7BC4C4","pantone_value":"14-4811"},{"id":5,"name":"tigerlily","year":2004,"color":"#E2583E","pantone_value":"17-1456"},{"id":6,"name":"blue turquoise","year":2005,"color":"#53B0AE","pantone_value":"15-5217"}],"support":{"url":"https://contentcaddy.io?utm_source=reqres&utm_medium=json&utm_campaign=referral","text":"Tired of writing endless social media content? Let Content Caddy generate it for you."}}
+
+22:32:41.467 [pool-2-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 1359
+1 < 200
+1 < Date: Sun, 24 Aug 2025 02:32:41 GMT
+1 < Content-Type: application/json
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+{"id":9223372016900011792,"category":{"id":0,"name":"DogBeryAwesome"},"name":"doggie cool","photoUrls":["https://prnt.sc/02W52K6hu5eR"],"tags":[{"id":0,"name":"string"}],"status":"sold"}
+
+22:32:41.471 [pool-2-thread-1] INFO  com.intuit.karate - [print] My new pet is:  9223372016900011792 
+22:32:41.476 [pool-2-thread-1] DEBUG com.intuit.karate - request:
+2 > GET https://petstore.swagger.io/v2/pet/9223372016900011792
+2 > Host: petstore.swagger.io
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+2 > Accept-Encoding: gzip,deflate
+
+
+22:32:41.573 [pool-2-thread-3] DEBUG com.intuit.karate - response time in milliseconds: 1465
+1 < 201
+1 < Date: Sun, 24 Aug 2025 02:32:41 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 77
+1 < Connection: keep-alive
+1 < CF-RAY: 973f70caafef7b96-ATL
+1 < Access-Control-Allow-Origin: *
+1 < Etag: W/"4d-mE5uMiv1TCzm73B54dMU9PCjjww"
+1 < Nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+1 < Ratelimit-Limit: 100
+1 < Ratelimit-Policy: 100;w=60
+1 < Ratelimit-Remaining: 98
+1 < Ratelimit-Reset: 60
+1 < Referrer-Policy: strict-origin-when-cross-origin
+1 < Report-To: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=Jxazbsp%2FjiWwjFMpOqedWD0hk%2F8y35ikyd0Lyq%2B9BsY%3D\u0026sid=c4c9725f-1ab0-44d8-820f-430df2718e11\u0026ts=1756002761"}],"max_age":3600}
+1 < Reporting-Endpoints: heroku-nel="https://nel.heroku.com/reports?s=Jxazbsp%2FjiWwjFMpOqedWD0hk%2F8y35ikyd0Lyq%2B9BsY%3D&sid=c4c9725f-1ab0-44d8-820f-430df2718e11&ts=1756002761"
+1 < Via: 1.1 heroku-router
+1 < X-Content-Type-Options: nosniff
+1 < X-Frame-Options: DENY
+1 < X-Request-Id: 0e3be4ed-79d0-94b3-6624-0f14611dff37
+1 < X-Xss-Protection: 1; mode=block
+1 < cf-cache-status: DYNAMIC
+1 < Server: cloudflare
+1 < server-timing: cfL4;desc="?proto=TCP&rtt=35984&min_rtt=35106&rtt_var=7807&sent=6&recv=9&lost=0&retrans=0&sent_bytes=3103&recv_bytes=869&delivery_rate=115320&cwnd=181&unsent_bytes=0&cid=9a0a762a4b3fdf52&ts=267&x=0"
+{"name":"Testson","job":"QA","id":"4","createdAt":"2025-08-24T02:32:41.542Z"}
+
+22:32:41.642 [pool-2-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 165
+2 < 200
+2 < Date: Sun, 24 Aug 2025 02:32:41 GMT
+2 < Content-Type: application/json
+2 < Transfer-Encoding: chunked
+2 < Connection: keep-alive
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+2 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+2 < Server: Jetty(9.2.9.v20150224)
+{"id":9223372016900011792,"category":{"id":0,"name":"DogBeryAwesome"},"name":"doggie cool","photoUrls":["https://prnt.sc/02W52K6hu5eR"],"tags":[{"id":0,"name":"string"}],"status":"sold"}
+
+22:32:41.651 [pool-2-thread-1] DEBUG com.intuit.karate - request:
+3 > PUT https://petstore.swagger.io/v2/pet
+3 > Content-Type: application/json; charset=UTF-8
+3 > Content-Length: 192
+3 > Host: petstore.swagger.io
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+3 > Accept-Encoding: gzip,deflate
+{"id":9223372016900011792,"category":{"id":0,"name":"DogBeryAwesome"},"name":"doggie cool","photoUrls":["https:\/\/prnt.sc\/02W52K6hu5eR"],"tags":[{"id":0,"name":"string"}],"status":"pending"}
+
+22:32:41.822 [pool-2-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 171
+3 < 200
+3 < Date: Sun, 24 Aug 2025 02:32:41 GMT
+3 < Content-Type: application/json
+3 < Transfer-Encoding: chunked
+3 < Connection: keep-alive
+3 < Access-Control-Allow-Origin: *
+3 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+3 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+3 < Server: Jetty(9.2.9.v20150224)
+{"id":9223372016900011792,"category":{"id":0,"name":"DogBeryAwesome"},"name":"doggie cool","photoUrls":["https://prnt.sc/02W52K6hu5eR"],"tags":[{"id":0,"name":"string"}],"status":"pending"}
+
+22:32:41.824 [pool-2-thread-1] INFO  com.intuit.karate - [print] {
+  "id": 9223372016900011792,
+  "category": {
+    "id": 0,
+    "name": "DogBeryAwesome"
+  },
+  "name": "doggie cool",
+  "photoUrls": [
+    "https://prnt.sc/02W52K6hu5eR"
+  ],
+  "tags": [
+    {
+      "id": 0,
+      "name": "string"
+    }
+  ],
+  "status": "pending"
+}
+ 
+22:32:41.825 [pool-2-thread-1] DEBUG com.intuit.karate - request:
+4 > DELETE https://petstore.swagger.io/v2/pet/9223372016900011792
+4 > Host: petstore.swagger.io
+4 > Connection: Keep-Alive
+4 > User-Agent: Apache-HttpClient/4.5.14 (Java/22.0.2)
+4 > Accept-Encoding: gzip,deflate
+
+
+22:32:41.999 [pool-2-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 173
+4 < 200
+4 < Date: Sun, 24 Aug 2025 02:32:42 GMT
+4 < Content-Type: application/json
+4 < Transfer-Encoding: chunked
+4 < Connection: keep-alive
+4 < Access-Control-Allow-Origin: *
+4 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+4 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+4 < Server: Jetty(9.2.9.v20150224)
+{"code":200,"type":"unknown","message":"9223372016900011792"}
+
+22:32:42.270 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<pass>> feature 1 of 2 (1 remaining) classpath:examples/pets/pets.feature
+22:32:42.318 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<pass>> feature 2 of 2 (0 remaining) classpath:examples/users/users.feature
